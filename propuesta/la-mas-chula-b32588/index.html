@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Propuesta para La + Chula · Widy</title>
+<meta name="claude:search" content="Propuesta comercial de una tienda online en Shopify para una marca de moda. Responde a las preguntas de la clienta sobre precio, plazos, servicios incluidos, cuota mensual y propiedad de la tienda, con ejemplos de tiendas de moda en el móvil. Fondo azul noche con acentos azules, estilo propuesta de agencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--night:#071230;--night2:#0d1a42;--blue:#1F5FF0;--sky:#8fb0ff;--ink:#0b1020;--soft:#55607a;--line:#e3e8f2;--panel:#f3f6fc;--ok:#12a150}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2{font-weight:700;letter-spacing:-.02em;line-height:1.06;margin:0}
+h1{font-size:clamp(38px,6vw,64px)}
+h2{font-size:clamp(30px,4.2vw,46px)}
+em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:0}
+h3{font-size:19px;margin:0 0 6px;line-height:1.3}
+p{margin:0}
+.lead{font-size:19px;color:var(--soft);max-width:640px;margin-top:16px}
+section{padding:96px 0}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--blue);margin-bottom:16px}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% 10%,#16307a 0%,transparent 60%),var(--night);color:#fff;padding:28px 0 0;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#c9d4f5}
+.logo{font-weight:800;font-size:24px;color:#fff;letter-spacing:-.03em}
+.logo b{color:var(--blue)}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end;padding-top:64px}
+.hero .tag{color:var(--sky)}
+.hero h1 em{color:#cfdcff}
+.hero .lead{color:#c3cdea}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#24356b;border:1px solid #24356b;border-radius:18px;overflow:hidden;margin:36px 0 34px}
+.facts div{background:var(--night2);padding:18px 18px 16px}
+.facts b{display:block;font-size:26px;font-weight:700;letter-spacing:-.02em;color:#fff}
+.facts span{font-size:14px;color:#aab6dc;line-height:1.35;display:block;margin-top:2px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:64px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;background:var(--blue);color:#fff;box-shadow:0 10px 30px -8px #1f5ff0aa}
+.btn.g{background:transparent;color:#fff;border:1px solid #3a4b82;box-shadow:none}
+.btn:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.phones{position:relative;height:540px}
+.ph{position:absolute;width:250px;border-radius:34px;padding:9px;background:#0b0f1c;box-shadow:0 40px 80px -20px #000c,0 0 0 1px #2b3866}
+.ph img{display:block;width:100%;border-radius:26px;aspect-ratio:390/760;object-fit:cover;object-position:top}
+.ph.a{right:150px;top:40px;transform:rotate(-5deg)}
+.ph.b{right:0;top:0;transform:rotate(4deg)}
+
+/* preguntas */
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
+.q{border:1px solid var(--line);border-radius:20px;padding:26px 26px 24px;background:#fff}
+.q small{display:block;font-size:14px;color:var(--soft);margin-bottom:8px}
+.q h3{font-size:22px;letter-spacing:-.01em}
+.q p{color:#2c3550;margin-top:6px}
+.q strong{color:var(--ink)}
+
+/* incluye */
+.inc{background:var(--panel)}
+.ig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.it{background:#fff;border-radius:18px;padding:22px;border:1px solid var(--line)}
+.it svg{width:26px;height:26px;color:var(--blue);margin-bottom:12px}
+.it p{color:var(--soft);font-size:16px}
+.opt{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.opt .it{border-style:dashed;background:transparent}
+.opt .it h3 span{font-size:13px;font-weight:600;color:var(--blue);background:#e6eeff;border-radius:99px;padding:3px 10px;margin-left:6px;vertical-align:2px}
+
+/* proceso */
+.steps{margin-top:44px;display:grid;gap:0;border-left:2px solid var(--line);margin-left:10px}
+.st{position:relative;padding:0 0 30px 34px}
+.st::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.st:last-child{padding-bottom:0}
+.st:last-child::before{background:var(--blue)}
+.st p{color:var(--soft);max-width:680px}
+.st .who{font-size:14px;font-weight:600;color:var(--blue)}
+.note{margin-top:34px;background:var(--night);color:#dbe3ff;border-radius:20px;padding:24px 26px;display:flex;gap:16px;align-items:flex-start}
+.note svg{flex:none;width:28px;height:28px;color:var(--sky)}
+.note b{color:#fff}
+
+/* inversión */
+.inv{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;margin-top:44px;align-items:start}
+.price{border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.row{display:flex;justify-content:space-between;gap:18px;padding:20px 24px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row b{font-size:17px}
+.row span{display:block;font-size:15px;color:var(--soft);margin-top:2px}
+.row .n{flex:none;text-align:right;font-weight:700;font-size:20px;white-space:nowrap}
+.row .n small{display:block;font-size:13px;font-weight:500;color:var(--soft)}
+.row.main{background:var(--night);color:#fff}
+.row.main span,.row.main .n small{color:#b5c1e6}
+.row.main .n{font-size:30px}
+.side{background:var(--panel);border-radius:22px;padding:24px}
+.side h3{margin-bottom:12px}
+.side ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.side li{display:flex;gap:10px;font-size:16px;color:#2c3550}
+.side li svg{flex:none;width:20px;height:20px;color:var(--ok);margin-top:3px}
+
+/* ejemplos */
+.ej{background:var(--night);color:#fff}
+.ej .lead{color:#b9c4e6}
+.ej .tag{color:var(--sky)}
+.eg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:44px}
+.e{text-decoration:none;display:block}
+.e .ph{position:static;width:100%;transform:none;transition:transform .25s}
+.e:hover .ph{transform:translateY(-6px)}
+.e b{display:block;margin-top:16px;font-size:18px}
+.e span{font-size:15px;color:#9fb0de}
+.e u{text-decoration:none;color:var(--sky);font-size:15px;font-weight:600}
+
+/* contacto */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.card{display:flex;gap:18px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:22px}
+.card img{width:84px;height:84px;border-radius:50%;object-fit:cover}
+.card b{display:block;font-size:19px}
+.card span{color:var(--soft);font-size:15px}
+.ct .btns{padding:24px 0 0}
+.ct .btn.g{color:var(--ink);border-color:#cfd7e8}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media(max-width:900px){
+ .hg{grid-template-columns:minmax(0,1fr);padding-top:44px}
+ .phones{height:420px;order:2}
+ .ph{width:200px}.ph.a{right:auto;left:calc(50% - 190px);top:30px}.ph.b{right:calc(50% - 190px)}
+ .btns{padding-bottom:36px}
+ .ig{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .eg{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .inv,.ct{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ section{padding:68px 0}
+ .w{padding:0 18px}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .facts div{display:flex;align-items:baseline;gap:12px}
+ .facts b{font-size:22px;flex:none}
+ .qa,.ig,.opt{grid-template-columns:minmax(0,1fr)}
+ .q{padding:22px}
+ .row{padding:18px}
+ .row.main .n{font-size:24px}
+ .eg{gap:14px}
+ .ph{border-radius:26px;padding:6px}.ph img{border-radius:21px}
+ .btn{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.e .ph{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="w">
+  <div class="top"><span class="logo">widy<b>.</b></span><span>Propuesta · 14 de diciembre de 2026</span></div>
+  <div class="hg">
+   <div>
+    <div class="tag">Propuesta para La + Chula · Conil de la Frontera</div>
+    <h1>Vuestra tienda online en Shopify, <em>lista para vender.</em></h1>
+    <p class="lead">Nos encargamos de todo el proceso: diseño, prendas, pagos, envíos y puesta en marcha. Tú sigues con las colecciones en India y nos das el OK al final.</p>
+    <div class="facts">
+     <div><b>350 €</b><span>+ IVA, pago único por la tienda completa</span></div>
+     <div><b>3 semanas</b><span>desde que tengamos fotos, precios y tallas</span></div>
+     <div><b>A tu nombre</b><span>la tienda, el dominio y los datos de clientas</span></div>
+    </div>
+    <div class="btns">
+     <a class="btn" href="https://wa.me/34624869847?text=Hola%20Widy%2C%20soy%20de%20La%20%2B%20Chula.%20He%20visto%20la%20propuesta%20y%20me%20gustar%C3%ADa%20organizar%20la%20llamada." target="_blank" rel="noopener">Organizar la llamada</a>
+     <a class="btn g" href="#preguntas">Ver las respuestas</a>
+    </div>
+   </div>
+   <div class="phones" aria-hidden="true">
+    <div class="ph a"><img src="img/carrusel.webp" alt=""></div>
+    <div class="ph b"><img src="img/fleury.webp" alt=""></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section id="preguntas">
+ <div class="w">
+  <div class="tag">Lo que nos preguntabas</div>
+  <h2>Tus seis preguntas, <em>contestadas.</em></h2>
+  <div class="qa" id="qa"></div>
+ </div>
+</section>
+
+<section class="inc">
+ <div class="w">
+  <div class="tag">Qué incluye</div>
+  <h2>Una tienda completa, <em>no una plantilla vacía.</em></h2>
+  <p class="lead">Todo esto va dentro de los 350 €. Cuando la publicamos, está lista para recibir el primer pedido.</p>
+  <div class="ig" id="ig"></div>
+  <div class="opt">
+   <div class="it"><h3>Stock unido con tus tiendas de Conil <span>Opcional</span></h3><p>Si vendéis en tienda con Shopify (TPV), el stock es el mismo en tienda y en la web: lo que se vende en Conil deja de estar disponible online. Lo vemos en la llamada según el sistema que uséis ahora.</p></div>
+   <div class="it"><h3>Anuncios para el lanzamiento <span>Opcional</span></h3><p>Cuando la tienda esté publicada, podemos llevar los anuncios en Instagram y Facebook para darla a conocer y traer las primeras ventas. Va aparte y solo si te encaja.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <div class="tag">Cómo trabajamos mientras estás en India</div>
+  <h2>Tú decides. <em>Nosotros lo hacemos.</em></h2>
+  <p class="lead">Trabajamos en remoto con todas nuestras tiendas. Con 4 horas y media de diferencia, lo que nos mandes por la mañana en India lo tenemos a primera hora aquí.</p>
+  <div class="steps" id="steps"></div>
+  <div class="note">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>
+   <p><b>Fecha de entrega por escrito.</b> En cuanto tengamos el material, te damos el día en que la tienda estará lista para revisar y lo dejamos puesto en el presupuesto. Si en algún momento falta algo de vuestra parte, te avisamos ese mismo día para que no se pare nada.</p>
+  </div>
+ </div>
+</section>
+
+<section class="inc">
+ <div class="w">
+  <div class="tag">Inversión</div>
+  <h2>Precio cerrado, <em>sin sorpresas.</em></h2>
+  <div class="inv">
+   <div class="price">
+    <div class="row main"><div><b>Tienda online completa en Shopify</b><span>Todo lo de «Qué incluye». La mitad al empezar y la otra mitad antes de publicar.</span></div><div class="n">350 €<small>+ IVA · pago único</small></div></div>
+    <div class="row"><div><b>Mantenimiento</b><span>Opcional y sin permanencia. Subimos las prendas nuevas, montamos rebajas y campañas, cambiamos fotos y textos y resolvemos dudas por WhatsApp.</span></div><div class="n">49 €<small>+ IVA / mes</small></div></div>
+    <div class="row"><div><b>Plan de Shopify</b><span>Lo pagas tú directamente a Shopify, a tu nombre. No pasa por nosotros. Shopify suele tener una promoción para los primeros meses.</span></div><div class="n">desde ~27 €<small>/ mes, precio de Shopify</small></div></div>
+    <div class="row"><div><b>Comisión por venta</b><span>La que cobra la pasarela de pago de Shopify por cada pedido con tarjeta, como en cualquier tienda online.</span></div><div class="n">según venta<small>la cobra Shopify</small></div></div>
+   </div>
+   <div class="side">
+    <h3>Lo que no pagas</h3>
+    <ul id="nopagas"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="ej">
+ <div class="w">
+  <div class="tag">Tiendas de moda que llevamos</div>
+  <h2>Están en vivo: <em>ábrelas desde el móvil.</em></h2>
+  <p class="lead">Todas en Shopify y cada una con su estilo. Toca cualquiera para verla de verdad.</p>
+  <div class="eg" id="eg"></div>
+ </div>
+</section>
+
+<section>
+ <div class="w ct">
+  <div>
+   <div class="tag">Siguiente paso</div>
+   <h2>Una llamada de 20 minutos <em>a la hora que te venga bien.</em></h2>
+   <p class="lead">Nos adaptamos a tu horario en India. En la llamada vemos vuestras colecciones, cuántas prendas hay, cómo vendéis en tienda y te damos la fecha de entrega.</p>
+   <div class="btns">
+    <a class="btn" href="https://wa.me/34624869847?text=Hola%20Widy%2C%20soy%20de%20La%20%2B%20Chula.%20He%20visto%20la%20propuesta%20y%20me%20gustar%C3%ADa%20organizar%20la%20llamada." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <a class="btn g" href="mailto:info@widy.agency?subject=La%20%2B%20Chula%20%C2%B7%20Tienda%20online">info@widy.agency</a>
+   </div>
+  </div>
+  <div class="card">
+   <img src="img/dario.webp" alt="Darío Pulido">
+   <div><b>Darío Pulido</b><span>Fundador de Widy · tu contacto durante todo el proyecto</span><br><span>WhatsApp +34 624 86 98 47 · info@widy.agency</span></div>
+  </div>
+ </div>
+</section>
+
+<footer><div class="w"><span>Widy · Tiendas online y webs · widy.agency</span><span>Precios sin IVA. Propuesta válida hasta el 15 de enero de 2027.</span></div></footer>
+
+<script>
+{
+const ic={
+ bag:'<path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/>',
+ grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+ card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+ truck:'<path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+ doc:'<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/>',
+ search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/>',
+ insta:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/>',
+ mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+ play:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/>',
+ edit:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+ phone:'<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg>`;
+const check='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
+
+const qa=[
+ ['Presupuesto','350 € + IVA, pago único.','La tienda completa, con todo lo de abajo. Se paga la mitad al empezar y la otra mitad antes de publicarla, cuando ya la hayas visto terminada.'],
+ ['Plazo','Unas 3 semanas.','Contadas desde que tengamos fotos, precios y tallas de las prendas. Te damos la <strong>fecha de entrega por escrito</strong> al empezar.'],
+ ['Qué incluye','Todo para vender desde el primer día.','Diseño con vuestra marca, todas las prendas subidas, pagos con tarjeta, Apple Pay, Google Pay y PayPal, envíos y recogida en tienda, dominio, textos legales y Google.'],
+ ['Cuota mensual','No es obligatoria.','Si quieres que nos encarguemos de subir lo nuevo, rebajas y cambios, el mantenimiento son <strong>49 € + IVA al mes, sin permanencia</strong>. Aparte, el plan de Shopify lo pagas tú directamente.'],
+ ['Propiedad','Sí, todo a tu nombre.','La cuenta de Shopify, el dominio y los datos de tus clientas son tuyos. Nosotros entramos como colaboradores; si algún día dejamos de trabajar juntos, la tienda sigue siendo tuya tal cual.'],
+ ['Gestionarla tú','Sí, y desde el móvil.','Te dejamos vídeos cortos para subir una prenda, cambiar un precio o ver los pedidos desde la app de Shopify. Y si prefieres no tocarla, lo hacemos nosotros.']
+];
+document.getElementById('qa').innerHTML=qa.map(([s,h,p])=>`<div class="q"><small>${s}</small><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const inc=[
+ ['bag','Diseño con vuestra marca','Logo, colores, tipografía y fotos de La + Chula. Pensada primero para el móvil, que es desde donde compra casi todo el mundo.'],
+ ['grid','Todas las prendas subidas','Las subimos nosotros con sus fotos, tallas, colores y stock, ordenadas por secciones y colecciones. Hasta 100 referencias; si tenéis más, lo vemos.'],
+ ['card','Pagos','Tarjeta, Apple Pay, Google Pay y PayPal, sin que la clienta tenga que crearse una cuenta. El dinero llega a tu banco.'],
+ ['truck','Envíos y recogida en tienda','Tarifas por zona, envío gratis a partir del importe que tú digas y la opción de recoger el pedido en vuestras tiendas de Conil.'],
+ ['globe','Dominio propio','Vuestra dirección en internet, a tu nombre, con certificado de seguridad.'],
+ ['doc','Textos legales','Aviso legal, privacidad, cookies, envíos y devoluciones, para vender tranquila.'],
+ ['search','Preparada para Google','Cada prenda con su título y descripción, la tienda rápida y dada de alta en Google. La posición no la puede garantizar nadie, pero sale bien hecha desde el primer día.'],
+ ['insta','Instagram y Facebook','Catálogo conectado para etiquetar prendas en vuestras publicaciones y que se pueda comprar desde Instagram.'],
+ ['mail','Correos automáticos','Confirmación de pedido, aviso de envío y recordatorio a quien deja el carrito a medias.'],
+ ['phone','Probada antes de publicar','Hacemos pedidos de prueba en móvil y ordenador: pago, correo, envío y devolución.'],
+ ['edit','2 rondas de cambios','Te enseñamos la tienda terminada; nos dices qué cambiar y lo ajustamos hasta dos veces. Con tu OK, se publica.'],
+ ['play','Formación en vídeo','Vídeos cortos con lo del día a día: subir prendas, cambiar precios, ver pedidos y hacer una devolución.']
+];
+document.getElementById('ig').innerHTML=inc.map(([i,h,p])=>`<div class="it">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const steps=[
+ ['Juntos · 20 min','Llamada','Vemos vuestras colecciones, el estilo que queréis y cómo vendéis en tienda. Te mandamos el presupuesto con la fecha de entrega.'],
+ ['Tú · una vez','Nos pasas el material','Logo, fotos de las prendas, precios y tallas. Vale un Excel, una carpeta de Drive o lo que tengas; si falta algo, te lo pedimos nosotros.'],
+ ['Nosotros','Montamos la tienda','Diseño, prendas, pagos, envíos, legales y Google. Te vamos mandando avances por WhatsApp para que lo veas desde India sin reuniones.'],
+ ['Tú · cuando quieras','Revisas y das el OK','Te enseñamos la tienda terminada, ajustamos lo que digas (hasta 2 rondas) y la publicamos.'],
+ ['Listo','Primer pedido','Tienda en vivo, a tu nombre, con los vídeos de formación para que la lleves tú o la sigamos llevando nosotros.']
+];
+document.getElementById('steps').innerHTML=steps.map(([w,h,p])=>`<div class="st"><div class="who">${w}</div><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const np=['Alta, permanencia ni penalización','El diseño: va incluido, no es una plantilla de pago aparte','Subir las prendas: las subimos nosotros','Cambios antes de publicar: 2 rondas incluidas','La tienda si algún día te vas: es tuya'];
+document.getElementById('nopagas').innerHTML=np.map(t=>`<li>${check}<span>${t}</span></li>`).join('');
+
+const ej=[
+ ['fleury','La Fleury','Kimonos y vestidos bordados · vende a toda Europa','https://www.lafleury.com/','lafleury.com'],
+ ['carrusel','Modas Carrusel','Moda mujer · Guillena, Sevilla','https://modascarrusel.es/','modascarrusel.es'],
+ ['carmela','La Carmela','Moda mujer y tallas grandes · Gelves','https://lacarmela.es/','lacarmela.es'],
+ ['lunares','Lunares del Este','Moda flamenca y mantones','https://www.lunaresdeleste.com/','lunaresdeleste.com']
+];
+document.getElementById('eg').innerHTML=ej.map(([i,n,d,u,t])=>`<a class="e" href="${u}" target="_blank" rel="noopener"><div class="ph"><img src="img/${i}.webp" alt="Tienda de ${n} en el móvil"></div><b>${n}</b><span>${d}</span><br><u>${t} ↗</u></a>`).join('');
+}
+</script>
+</body>
+</html>
