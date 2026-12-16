@@ -20,7 +20,7 @@ header p{max-width:660px;color:#c9d3f2;font-size:17px;margin:0}
 .rules div{background:#0e1d4a;border-radius:14px;padding:16px}
 .rules b{display:block;font-size:26px;color:#fff;line-height:1.1}.rules span{color:#c9d3f2;font-size:14px}
 nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-nav .w{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+
 nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600}
 nav a:hover,nav a:focus-visible{background:var(--blue);color:#fff}
 html{scroll-padding-top:64px}
@@ -60,7 +60,22 @@ details.more>summary:focus-visible{outline:2px solid var(--blue);outline-offset:
 .diag div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:15px}
 .diag a{font-weight:700;text-decoration:none}
 .base ol{margin:0;padding-left:20px}.base li{margin:8px 0}
-@media(max-width:600px){.diag div{grid-template-columns:1fr;gap:2px}}
+@media(max-width:600px){.rules{grid-template-columns:1fr 1fr;gap:8px}.rules div{padding:12px}.rules b{font-size:22px}.rules span{font-size:13px}.diag div{grid-template-columns:1fr;gap:2px}}
+nav .nb{display:grid;gap:8px;padding-top:10px;padding-bottom:10px}
+nav .chips{display:flex;gap:8px;overflow-x:auto}
+nav .w.nb{display:grid}
+#q{width:100%;font:16px Figtree,sans-serif;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:0 14px;color:var(--ink);background:#fff}
+#q:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.ph{background:#ffe9a8;color:#071230;border-radius:6px;padding:0 6px;font-weight:700;white-space:nowrap}
+.gu .ph{background:#ffd34d}
+.none{padding:24px 0;color:var(--mute)}
+.scroll{overflow-x:auto}
+.tb{width:100%;border-collapse:collapse;font-size:15px}
+.tb th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
+.tb td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tb td:last-child{font-weight:800;color:var(--blue);white-space:nowrap}
+.tb a{color:var(--ink);text-decoration:none;font-weight:600}
+html{scroll-padding-top:120px}
 ul.n{padding-left:20px;margin:0}ul.n li{margin:6px 0}
 footer{padding:36px 0 44px;color:var(--mute);font-size:13px}
 @media(max-width:760px){.row{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.row .info{grid-column:1/-1}}
@@ -76,7 +91,7 @@ footer{padding:36px 0 44px;color:var(--mute);font-size:13px}
 <div><b>7 días</b><span>desde que paga el cliente hasta que cobras tú</span></div>
 </div>
 </div></header>
-<nav><div class="w" id="nav"></div></nav>
+<nav><div class="w nb"><input id="q" type="search" placeholder="Buscar: llamadas, Instagram, concesionario…" aria-label="Buscar servicio"><div class="chips" id="nav"></div></div></nav>
 <div class="w">
 <section id="que"><h2>Qué ofrecer según lo que te cuente</h2><p class="sub">Escucha primero. Según lo que diga, ofrece UN servicio (el que resuelve lo que más le duele). Los demás, como añadido al final.</p>
 <div class="diag" id="diag"></div></section>
@@ -91,6 +106,8 @@ footer{padding:36px 0 44px;color:var(--mute);font-size:13px}
 </div>
 <main class="w" id="main"></main>
 <div class="w">
+<section id="tabla"><h2>Tus comisiones de un vistazo</h2><p class="sub">Lo que cobras por cada cierre, a los 7 días de que pague el cliente.</p>
+<div class="scroll"><table class="tb" id="tb"><thead><tr><th>Servicio</th><th>El cliente paga</th><th>Tu comisión</th></tr></thead><tbody></tbody></table></div></section>
 <section id="como"><h2>Cómo funciona</h2><p class="sub">Tú no buscas clientes: te los paso yo. Tu trabajo es llamar y cerrar.</p>
 <div class="how">
 <div><b>1. Te paso los contactos</b>Cada servicio tiene su lista de negocios que ya han contestado, han visto el vídeo o han pedido información.</div>
@@ -114,23 +131,32 @@ const G=window.WIDY_G;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
 const slug=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const ph=t=>esc(t).replace(/\{nombre\}/g,'<span class="ph">nombre del cliente</span>').replace(/\[tu nombre\]/g,'<span class="ph">tu nombre</span>');
 const ficha=x=>`<details class="more"><summary>Cómo venderlo y guion</summary><div class="fx">
+<div class="gu"><h4>Guion de la llamada</h4><ol>${(x.g||[]).map(l=>`<li>${ph(l)}</li>`).join('')}</ol><div class="cl">${esc(x.cierre)}</div><button class="cp" type="button">Copiar guion</button></div>
+<div><h4>Si te dice…</h4><div class="obj">${(x.obj||[]).map(([o,r])=>`<div><b>«${esc(o)}»</b>${esc(r)}</div>`).join('')}</div></div>
+<div class="arg"><h4>Cómo vendérselo</h4>${esc(x.arg)}</div>
+<div><h4>Preguntas para hacerle</h4><ul>${li(x.q)}</ul></div>
+<div><h4>A quién ofrecérselo: señales</h4><ul>${li(x.sig)}</ul></div>
 <div><h4>En qué consiste (lo que incluye)</h4><ul>${li(x.inc)}</ul></div>
 <div class="no"><h4>Lo que NO incluye (dilo claro)</h4><ul>${li(x.no)}</ul></div>
-<div><h4>A quién ofrecérselo: señales</h4><ul>${li(x.sig)}</ul></div>
-<div><h4>Preguntas para hacerle</h4><ul>${li(x.q)}</ul></div>
-<div class="arg"><h4>Cómo vendérselo</h4>${esc(x.arg)}</div>
-<div><h4>Si te dice…</h4><div class="obj">${(x.obj||[]).map(([o,r])=>`<div><b>«${esc(o)}»</b>${esc(r)}</div>`).join('')}</div></div>
-<div class="gu"><h4>Guion</h4><ol>${li(x.g)}</ol><div class="cl">${esc(x.cierre)}</div><button class="cp" type="button">Copiar guion</button></div>
 </div></details>`;
 const row=x=>`<div class="row" id="${slug(x.n)}"><div class="info"><h3>${esc(x.n)}</h3><p class="for">${esc(x.f)}</p><p>${esc(x.d)}</p>${x.cs?`<div class="case">${esc(x.cs)}</div>`:''}${x.u?`<a class="go" href="${x.u}" target="_blank" rel="noopener">Ver la página para el cliente →</a>`:''}</div><div class="mk"><div class="k">Agencia</div><div class="v">${esc(x.mk)}</div></div><div><div class="k">Widy</div><div class="v">${esc(x.p)}<small>${esc(x.m)}</small></div></div><div class="cm"><div class="k">Tu comisión</div><div class="v">${esc(x.c)}</div></div>${ficha(x)}</div>`;
 document.getElementById('main').innerHTML=G.map(g=>`<section id="${g.id}"><h2>${esc(g.t)}</h2><p class="sub">${esc(g.s)}</p><div class="list">${g.p.map(row).join('')}</div></section>`).join('');
-document.getElementById('nav').innerHTML='<a href="#que">Qué ofrecer</a><a href="#base">La llamada</a>'+G.map(g=>`<a href="#${g.id}">${esc(g.t)}</a>`).join('')+'<a href="#como">Cómo funciona</a><a href="#normas">Normas</a>';
+document.getElementById('nav').innerHTML='<a href="#que">Qué ofrecer</a><a href="#base">La llamada</a>'+G.map(g=>`<a href="#${g.id}">${esc(g.t)}</a>`).join('')+'<a href="#tabla">Comisiones</a><a href="#como">Cómo funciona</a><a href="#normas">Normas</a>';
 const D=[["No tiene web, solo redes","Web para negocio"],["Tienda que vende solo en local o por Instagram","Tienda online"],["Quiere web y clientes pero no puede pagar un montaje","Pack Negocio local"],["Tienda que quiere vender online en serio y no tiene tiempo","Pack Tienda que vende"],["Concesionario o compraventa que no da abasto con los mensajes","Hey Nora para concesionarios"],["Otro negocio que contesta las mismas preguntas todo el día por WhatsApp","Hey Nora para otros negocios"],["Se le escapan llamadas","Agente de voz"],["Le piden cita por WhatsApp o teléfono todo el rato","Reservas online"],["Manda presupuestos y no hace seguimiento","CRM propio"],["Tiene web pero nadie le encuentra en Google","Ficha de Google y reseñas"],["Quiere clientes ya y puede invertir en publicidad","Anuncios en Facebook e Instagram"],["Instagram parado, no tiene tiempo de publicar","Contenido para redes"],["Oficina con mucho papeleo y plazos","Agentes de IA para la oficina"],["Empresa con equipo que lo lleva todo en Excel","Software a medida"],["Restaurante con la carta en PDF","Web de restaurante o bar"]];
 document.getElementById('diag').innerHTML=D.map(([a,b])=>`<div><span>${esc(a)}</span><a href="#${slug(b)}">→ ${esc(b)}</a></div>`).join('');
+document.querySelector('#tb tbody').innerHTML=G.flatMap(g=>g.p).map(x=>`<tr><td><a href="#${slug(x.n)}">${esc(x.n)}</a></td><td>${esc(x.p)} ${esc(x.m)}</td><td>${esc(x.c)}</td></tr>`).join('');
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const idx=new Map(G.flatMap(g=>g.p).map(x=>[slug(x.n),norm([x.n,x.f,x.d,x.cs,...(x.sig||[]),...(x.inc||[]),...(x.q||[])].join(' '))]));
+document.getElementById('q').addEventListener('input',e=>{const v=norm(e.target.value.trim());let any=0;
+document.querySelectorAll('#main section').forEach(sec=>{let n=0;sec.querySelectorAll('.row').forEach(r=>{const ok=!v||v.split(/\s+/).every(w=>idx.get(r.id).includes(w));r.hidden=!ok;if(ok)n++});sec.hidden=!n;any+=n});
+['que','base'].forEach(i=>document.getElementById(i).hidden=!!v);
+let m=document.getElementById('none');if(!any){if(!m){m=document.createElement('p');m.id='none';m.className='none';document.getElementById('main').append(m)}m.textContent='No hay ningún servicio con «'+e.target.value+'». Prueba con otra palabra.'}else if(m)m.remove();
+if(v)document.getElementById('main').scrollIntoView({block:'start'})});
 document.addEventListener('click',e=>{
 const b=e.target.closest('.cp');if(b){const t=[...b.parentElement.querySelectorAll('li')].map((l,i)=>(i+1)+'. '+l.textContent).join('\n');navigator.clipboard.writeText(t).then(()=>{b.textContent='Copiado ✓';setTimeout(()=>b.textContent='Copiar guion',1500)}).catch(()=>{});return}
-const a=e.target.closest('.diag a');if(a){const r=document.querySelector(a.getAttribute('href'));const d=r&&r.querySelector('details');if(d)d.open=true}
+const a=e.target.closest('.diag a,.tb a');if(a){const r=document.querySelector(a.getAttribute('href'));const d=r&&r.querySelector('details');if(d)d.open=true}
 });
 }
 </script>
