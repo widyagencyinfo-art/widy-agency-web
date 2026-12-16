@@ -2,136 +2,260 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Comerciales · Widy</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="claude:search" content="Apartado interno de una agencia de webs, tiendas e inteligencia artificial para sus comerciales a comisión. Lista todos los servicios por grupos, con precio orientativo de agencia, precio propio, comisión por cierre y la página que se le puede mandar al cliente.">
+<meta name="claude:search" content="Apartado interno de Widy para sus comerciales a comisión: todos los servicios con ejemplos reales de clientes, precio, comisión, ficha de venta y guion de llamada. Estilo oscuro de la marca con móviles de webs reales.">
 <link rel="icon" href="/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Instrument+Serif:ital@1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#071230;--mute:#55607a;--line:#e3e7f2;--soft:#f2f5fd;--blue:#1F5FF0;--night:#071230}
+:root{--n0:#040A1C;--n1:#071230;--n2:#0C1D4B;--blue:#1F5FF0;--blue2:#2C69F6;--sky:#9CC6FF;--ice:#DCE8FF;--ink:#071230;--mut:#57627F;--line:#E3E8F3;--paper:#F5F7FC;--head:'Figtree',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--mono:'Geist Mono',ui-monospace,monospace;--body:'Geist',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--blue)}
-.w{max-width:1120px;margin:0 auto;padding:0 20px}
-header{background:var(--night);color:#fff;padding:40px 0 36px}
-.logo{font-weight:800;font-size:22px;color:#fff;text-decoration:none}.logo b{color:var(--blue)}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:18px 0 12px;font-weight:800;letter-spacing:-1px}
-h1 em,h2 em{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic}
-header p{max-width:660px;color:#c9d3f2;font-size:17px;margin:0}
-.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:28px}
-.rules div{background:#0e1d4a;border-radius:14px;padding:16px}
-.rules b{display:block;font-size:26px;color:#fff;line-height:1.1}.rules span{color:#c9d3f2;font-size:14px}
-nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-
-nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600}
-nav a:hover,nav a:focus-visible{background:var(--blue);color:#fff}
-html{scroll-padding-top:64px}
-section{padding:40px 0 8px}
-h2{font-size:clamp(24px,3.4vw,34px);line-height:1.1;margin:0 0 4px;letter-spacing:-.5px}
-.sub{color:var(--mute);margin:0 0 18px;max-width:700px}
-.list{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.9fr) minmax(0,.9fr) minmax(0,.7fr);gap:16px;align-items:start;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.row h3{margin:0 0 2px;font-size:18px;line-height:1.25}
-.row .for{color:var(--mute);font-size:14px;margin:0 0 6px}
-.row p{margin:0;font-size:15px}
-.row .case{font-size:13px;color:var(--mute);margin-top:6px}
-.row .go{font-size:14px;font-weight:600;display:inline-block;margin-top:6px}
-.k{font-size:12px;color:var(--mute)}
-.v{font-weight:800;font-size:17px;line-height:1.25}.v small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
-.mk .v{color:var(--mute);font-weight:600}
-.cm .v{color:var(--blue)}
-.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
-.how div{background:var(--soft);border-radius:14px;padding:18px}.how b{display:block;font-size:17px;margin-bottom:4px}
-.row{grid-template-columns:minmax(0,1.6fr) minmax(0,.9fr) minmax(0,.9fr) minmax(0,.7fr)}
-details.more{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
-details.more>summary{cursor:pointer;font-weight:800;color:var(--blue);list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;background:var(--soft)}
-details.more>summary::-webkit-details-marker{display:none}
-details.more>summary::after{content:"＋";font-weight:800}details.more[open]>summary::after{content:"－"}
-details.more>summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;padding:16px 0 6px}
-.fx h4{margin:0 0 6px;font-size:15px}
-.fx ul{margin:0;padding-left:18px;font-size:15px}.fx li{margin:4px 0}
-.fx .no li{color:var(--mute)}
-.arg{background:#eef3ff;border-radius:12px;padding:14px 16px;font-size:15px}
-.obj{display:grid;gap:8px;font-size:15px}.obj div{border-left:3px solid var(--blue);padding:2px 0 2px 12px}.obj b{display:block}
-.gu{background:var(--night);color:#fff;border-radius:14px;padding:18px 20px;grid-column:1/-1}
-.gu h4{color:#fff}.gu ol{margin:0;padding-left:20px}.gu li{margin:8px 0;color:#dfe6ff}
-.gu .cl{margin-top:12px;color:#9fb0e0;font-size:14px}
-.cp{margin-top:10px;background:var(--blue);color:#fff;border:0;border-radius:99px;min-height:44px;padding:0 16px;font:600 14px Figtree,sans-serif;cursor:pointer}
-.diag{display:grid;gap:8px}
-.diag div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:15px}
-.diag a{font-weight:700;text-decoration:none}
-.base ol{margin:0;padding-left:20px}.base li{margin:8px 0}
-@media(max-width:600px){.rules{grid-template-columns:1fr 1fr;gap:8px}.rules div{padding:12px}.rules b{font-size:22px}.rules span{font-size:13px}.diag div{grid-template-columns:1fr;gap:2px}}
-nav .nb{display:grid;gap:8px;padding-top:10px;padding-bottom:10px}
-nav .chips{display:flex;gap:8px;overflow-x:auto}
-nav .w.nb{display:grid}
-#q{width:100%;font:16px Figtree,sans-serif;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:0 14px;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3,h4{font-family:var(--head);letter-spacing:-.02em}
+em{font-family:var(--ser);font-weight:400;font-style:italic;letter-spacing:0}
+.tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--sky);display:inline-flex;align-items:center;gap:8px}
+.tag i{width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 12px #3ddc84}
+/* HERO */
+.hero{position:relative;background:var(--n0);color:#fff;overflow:hidden;padding:34px 0 0}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto auto;width:900px;height:900px;background:radial-gradient(closest-side,rgba(31,95,240,.55),transparent 70%);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:auto auto -40% -20%;width:800px;height:700px;background:radial-gradient(closest-side,rgba(156,198,255,.16),transparent 70%);pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.logo{font:800 24px var(--head);color:#fff;text-decoration:none}.logo b{color:var(--blue)}
+.who{display:flex;align-items:center;gap:10px;color:#c9d3f2;font-size:14px}.who img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.2)}
+.hgrid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;padding:46px 0 34px}
+.hero h1{font-size:clamp(38px,5.6vw,68px);line-height:1.02;margin:16px 0 18px;font-weight:800}
+.hero h1 em{color:var(--sky)}
+.hero p.l{color:#c4cff0;font-size:18px;max-width:560px;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:700 16px var(--head);text-decoration:none;border:0;cursor:pointer}
+.btn.m{background:linear-gradient(135deg,#2C69F6,#1F5FF0 55%,#3A46DC);color:#fff;box-shadow:0 10px 30px -10px rgba(31,95,240,.8),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.g{color:#fff;border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.05)}
+.phones{position:relative;height:470px}
+.ph{position:absolute;width:200px;border-radius:30px;overflow:hidden;border:6px solid #0f1a3a;box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08);background:#000}
+.ph img{width:100%;aspect-ratio:420/715;object-fit:cover}
+.ph.a{left:4%;top:60px;transform:rotate(-8deg)}.ph.b{left:33%;top:0;z-index:2;width:220px}.ph.c{right:2%;top:70px;transform:rotate(8deg)}
+.ph span{position:absolute;left:10px;bottom:10px;font:600 12px var(--head);background:rgba(4,10,28,.75);backdrop-filter:blur(6px);padding:5px 10px;border-radius:99px}
+.logos{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:18px 40px;padding:22px 0;border-top:1px solid rgba(255,255,255,.1)}
+.logos small{font-family:var(--mono);color:#8ea0d6;font-size:12px}
+.logos img{height:26px;width:auto;opacity:.85}
+.rules{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:6px 0 40px}
+.rules div{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:20px}
+.rules b{display:block;font:800 34px/1 var(--head);color:#fff;margin-bottom:8px}.rules b em{color:var(--sky);font-size:.9em}
+.rules span{color:#b8c4ea;font-size:14px;line-height:1.45}
+/* NAV */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .w{display:grid;gap:8px;padding-top:10px;padding-bottom:10px}
+#q{width:100%;font:16px var(--body);min-height:46px;border:1px solid var(--line);border-radius:14px;padding:0 16px 0 42px;color:var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%2357627F' stroke-width='2'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m13 13 4 4'/%3E%3C/svg%3E") 14px center no-repeat}
 #q:focus{outline:2px solid var(--blue);border-color:var(--blue)}
-.ph{background:#ffe9a8;color:#071230;border-radius:6px;padding:0 6px;font-weight:700;white-space:nowrap}
-.gu .ph{background:#ffd34d}
-.none{padding:24px 0;color:var(--mute)}
-.scroll{overflow-x:auto}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font:600 14px var(--head);display:inline-flex;align-items:center;gap:7px}
+.chips a i{width:8px;height:8px;border-radius:50%}
+.chips a:hover,.chips a:focus-visible{background:var(--ink);color:#fff}
+/* SECCIONES */
+section{padding:70px 0}
+.alt{background:var(--paper)}
+.sh{max-width:760px;margin-bottom:30px}
+.sh .k{font-family:var(--mono);font-size:12px;letter-spacing:.06em;display:inline-flex;align-items:center;gap:8px;color:var(--mut)}
+.sh .k i{width:10px;height:10px;border-radius:3px}
+.sh h2{font-size:clamp(30px,4.2vw,46px);line-height:1.05;margin:10px 0 12px;font-weight:800}
+.sh p{color:var(--mut);font-size:17px;margin:0}
+/* Qué ofrecer */
+.diag{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.diag a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;transition:transform .3s var(--ease),box-shadow .3s}
+.diag a:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(7,18,48,.35)}
+.diag span{color:var(--mut);font-size:15px}
+.diag b{font:700 17px var(--head);color:var(--ink)}.diag b:after{content:" →";color:var(--blue)}
+/* Llamada */
+.call{background:var(--n1);color:#fff;position:relative;overflow:hidden}
+.call:before{content:"";position:absolute;right:-200px;top:-200px;width:700px;height:700px;background:radial-gradient(closest-side,rgba(31,95,240,.45),transparent 70%)}
+.call .sh p,.call .sh .k{color:#b8c4ea}
+.steps{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.steps div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:20px}
+.steps b{display:block;font:800 44px/1 var(--head);color:var(--blue2);margin-bottom:12px}
+.steps h4{margin:0 0 6px;font-size:17px}
+.steps p{margin:0;color:#c4cff0;font-size:14.5px}
+.steps q{color:#fff}
+/* Tarjetas de servicio */
+.list{display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 1px 0 rgba(7,18,48,.03),0 24px 50px -36px rgba(7,18,48,.35)}
+.cin{display:grid;grid-template-columns:300px minmax(0,1fr)}
+.vis{position:relative;background:var(--c,#1F5FF0);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 92%,#fff),color-mix(in srgb,var(--c) 70%,#040A1C));display:flex;align-items:flex-end;justify-content:center;gap:10px;padding:26px 18px 0;min-height:270px;overflow:hidden}
+.vis .mm{width:46%;max-width:150px;border-radius:20px 20px 0 0;overflow:hidden;border:5px solid #0f1a3a;border-bottom:0;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+.vis .mm img{width:100%;aspect-ratio:420/600;object-fit:cover;object-position:top}
+.vis .mm:nth-child(2){margin-bottom:-24px}
+.vis .pc{width:100%;margin:auto 0 26px;border-radius:12px;overflow:hidden;border:5px solid #0f1a3a;box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+.vis .pc img{width:100%;aspect-ratio:720/470;object-fit:cover;object-position:top}
+.vis .ex{position:absolute;top:12px;left:12px;font:500 11px var(--mono);color:#fff;background:rgba(4,10,28,.45);padding:4px 9px;border-radius:99px}
+/* ilustraciones */
+.il{align-self:center;width:100%;max-width:250px;margin-bottom:26px;display:grid;gap:8px;font-size:13.5px;line-height:1.4}
+.bub{padding:9px 12px;border-radius:14px;max-width:85%;box-shadow:0 8px 20px -12px rgba(0,0,0,.5)}
+.bub.i{background:#fff;color:var(--ink);border-bottom-left-radius:4px}
+.bub.o{background:#d9fdd3;color:#0b2a17;justify-self:end;border-bottom-right-radius:4px}
+.bub small{display:block;font-size:11px;opacity:.6;margin-top:2px}
+.tile{background:#fff;color:var(--ink);border-radius:16px;padding:14px;box-shadow:0 14px 30px -16px rgba(0,0,0,.55)}
+.tile .r{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line)}.tile .r:last-child{border:0}
+.tile .h{font:700 14px var(--head);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:#3ddc84;display:inline-block}
+.pipe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pipe div{background:rgba(255,255,255,.14);border-radius:10px;padding:6px;color:#fff;font-size:11px;font-weight:600}
+.pipe p{margin:5px 0 0;background:#fff;color:var(--ink);border-radius:7px;padding:5px 6px;font-weight:500}
+.big{color:#fff;text-align:left}.big b{display:block;font:800 64px/1 var(--head)}.big span{font-size:14px;color:rgba(255,255,255,.85)}
+.stars{color:#f5b400;letter-spacing:2px}
+.srch{background:#fff;border-radius:99px;padding:9px 14px;color:var(--ink);box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
+.res{background:#fff;border-radius:12px;padding:10px 12px;color:var(--ink)}.res b{color:#1a0dab;display:block}.res small{color:#1e8e3e}
+.lg{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;background:rgba(4,10,28,.35);border-radius:16px;padding:16px}.lg img{height:22px;width:auto}
+.play{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 20px 40px -16px rgba(0,0,0,.6)}.play img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.play:after{content:"";position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M6 3l14 8-14 8z' fill='%23071230'/%3E%3C/svg%3E") 21px center no-repeat}
+/* contenido de tarjeta */
+.ct{padding:26px 28px 22px;display:flex;flex-direction:column;gap:10px}
+.ct h3{margin:0;font-size:24px;line-height:1.15;font-weight:800}
+.for{margin:0;color:var(--mut);font-size:15px}
+.ct p.d{margin:0;font-size:16px}
+.case{display:inline-flex;align-items:flex-start;gap:8px;font-size:14px;background:var(--paper);border-radius:12px;padding:9px 12px;color:#26314f}
+.case:before{content:"✓";color:#17B26A;font-weight:800}
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.price>div{border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.price .k{font:500 11px var(--mono);letter-spacing:.04em;color:var(--mut)}
+.price .v{font:800 19px/1.2 var(--head);margin-top:4px}.price .v small{display:block;font:500 12.5px var(--body);color:var(--mut);margin-top:3px}
+.price .mk .v{color:#7b84a0;font-weight:700;font-size:16px}
+.price .cm{background:var(--ink);border-color:var(--ink)}.price .cm .k{color:var(--sky)}.price .cm .v{color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:4px}
+.go{font:600 14px var(--head);text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px}
+details.more{border-top:1px solid var(--line)}
+details.more>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 28px;font:800 16px var(--head);color:var(--blue);min-height:56px}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary:after{content:"+";width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:20px;flex:none;transition:transform .3s var(--ease)}
+details.more[open]>summary:after{transform:rotate(45deg)}
+details.more>summary:focus-visible{outline:2px solid var(--blue);outline-offset:-4px;border-radius:12px}
+.fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:4px 28px 28px}
+.fx h4{margin:0 0 8px;font-size:15px}
+.fx ul{margin:0;padding-left:18px;font-size:15px}.fx li{margin:5px 0}
+.fx .no li{color:var(--mut)}
+.arg{background:#eef3ff;border-radius:16px;padding:16px 18px;font-size:15px}
+.obj{display:grid;gap:10px;font-size:15px}.obj div{background:var(--paper);border-radius:14px;padding:10px 14px}.obj b{display:block;font-family:var(--head)}
+.gu{grid-column:1/-1;background:var(--n1);color:#fff;border-radius:20px;padding:22px 24px;position:relative;overflow:hidden}
+.gu:before{content:"";position:absolute;right:-120px;top:-160px;width:380px;height:380px;background:radial-gradient(closest-side,rgba(31,95,240,.45),transparent 70%)}
+.gu h4{color:#fff;position:relative}.gu ol{margin:0;padding-left:22px;position:relative}.gu li{margin:9px 0;color:#e3e9ff}
+.gu .cl{margin-top:12px;color:#a9b6e2;font-size:14px;position:relative}
+.ph2{background:#ffd34d;color:#071230;border-radius:6px;padding:0 6px;font-weight:700;white-space:nowrap}
+.cp{position:relative;margin-top:14px;background:#fff;color:var(--ink);border:0;border-radius:99px;min-height:44px;padding:0 18px;font:700 14px var(--head);cursor:pointer}
+/* tabla */
+.tbw{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
 .tb{width:100%;border-collapse:collapse;font-size:15px}
-.tb th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
-.tb td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
-.tb td:last-child{font-weight:800;color:var(--blue);white-space:nowrap}
+.tb th{text-align:left;font:500 12px var(--mono);letter-spacing:.04em;color:var(--mut);padding:12px 18px;background:var(--paper)}
+.tb td{padding:13px 18px;border-top:1px solid var(--line);vertical-align:top}
+.tb td:last-child{font:800 16px var(--head);color:var(--blue);white-space:nowrap}
 .tb a{color:var(--ink);text-decoration:none;font-weight:600}
-html{scroll-padding-top:120px}
-ul.n{padding-left:20px;margin:0}ul.n li{margin:6px 0}
-footer{padding:36px 0 44px;color:var(--mute);font-size:13px}
-@media(max-width:760px){.row{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.row .info{grid-column:1/-1}}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.how div{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}.how b{display:block;font:800 18px var(--head);margin-bottom:6px}
+ul.n{padding:0;margin:0;list-style:none;display:grid;gap:10px}
+ul.n li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.end{background:var(--n0);color:#fff;text-align:center;padding:70px 0}
+.end img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto 16px;border:3px solid rgba(255,255,255,.2)}
+.end h2{font-size:clamp(28px,4vw,42px);margin:0 0 10px}
+.end p{color:#b8c4ea;margin:0 auto 22px;max-width:520px}
+footer{background:var(--n0);color:#7f8cb5;font-size:13px;padding:0 0 30px;text-align:center}
+.none{padding:24px 0;color:var(--mut)}
+[hidden]{display:none!important}
+@media(max-width:980px){.hgrid{grid-template-columns:1fr}.phones{height:360px}.ph{width:150px}.ph.b{width:165px}.steps{grid-template-columns:1fr 1fr}.fx{grid-template-columns:1fr 1fr}.rules{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.cin{grid-template-columns:1fr}.vis{min-height:220px}.fx{grid-template-columns:1fr;padding:4px 18px 22px}.ct{padding:20px 18px 18px}details.more>summary{padding:14px 18px}.how{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.price{gap:6px;grid-template-columns:1fr 1fr}.price>div{padding:10px}.price .mk{grid-column:1/-1}.price .v{font-size:16px}section{padding:52px 0}.who span{display:none}.rules b{font-size:26px}.rules div{padding:14px}.tb th,.tb td{padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header><div class="w">
-<a class="logo" href="/">widy<b>.</b></a>
-<h1>Todo lo que vendes con Widy, <em>y lo que ganas</em></h1>
-<p>Todos nuestros servicios en una página. En cada uno: qué es, a quién ofrecérselo, cómo vendérselo, qué contestar si pone pegas y el guion de la llamada. Pulsa «Cómo venderlo y guion».</p>
+<header class="hero"><div class="w">
+<div class="top"><a class="logo" href="/">widy<b>.</b></a><div class="who"><span>Equipo comercial</span><img src="/home/img/dario-cara.jpg" alt="Darío"></div></div>
+<div class="hgrid">
+<div>
+<div class="tag"><i></i>APARTADO PARA COMERCIALES</div>
+<h1>Todo lo que vendes con Widy, <em>y lo que ganas.</em></h1>
+<p class="l">19 servicios con ejemplos de clientes reales, el precio, tu comisión y el guion exacto para cada llamada. Abre cualquier servicio y tienes todo lo que necesitas para cerrarlo.</p>
+<div class="btns"><a class="btn m" href="#que">Qué ofrecer a cada cliente</a><a class="btn g" href="#base">La llamada en 5 pasos</a></div>
+</div>
+<div class="phones" aria-hidden="true">
+<div class="ph a"><img src="/home/img/m-fleury.webp" alt=""><span>La Fleury</span></div>
+<div class="ph b"><img src="/home/img/m-motovatio.webp" alt=""><span>Motovatio</span></div>
+<div class="ph c"><img src="/home/img/m-jyc.webp" alt=""><span>JYC Peluqueros</span></div>
+</div>
+</div>
 <div class="rules">
 <div><b>10 %</b><span>del montaje en proyectos de empresa grande</span></div>
-<div><b>100 €</b><span>por concesionario o tienda online cerrados</span></div>
-<div><b>10 %</b><span>de los 3 primeros meses en servicios al mes (máximo 100 €)</span></div>
-<div><b>7 días</b><span>desde que paga el cliente hasta que cobras tú</span></div>
+<div><b>100 €</b><span>por cada concesionario o tienda online que cierres</span></div>
+<div><b>10 %</b><span>de los 3 primeros meses en servicios al mes (máx. 100 €)</span></div>
+<div><b>7 <em>días</em></b><span>desde que paga el cliente hasta que cobras tú</span></div>
 </div>
+<div class="logos"><small>YA TRABAJAN CON NOSOTROS</small><img src="/home/img/clientes/b-fleury.webp" alt="La Fleury"><img src="/home/img/clientes/b-carmela.webp" alt="La Carmela"><img src="/home/img/clientes/b-carrusel.webp" alt="Modas Carrusel"><img src="/home/img/clientes/b-trattoria.webp" alt="La Trattoria"><img src="/home/img/clientes/b-boutique.webp" alt="La Boutique"><img src="/home/img/clientes/motovatio.svg" alt="Motovatio" style="filter:brightness(0) invert(1)"></div>
 </div></header>
-<nav><div class="w nb"><input id="q" type="search" placeholder="Buscar: llamadas, Instagram, concesionario…" aria-label="Buscar servicio"><div class="chips" id="nav"></div></div></nav>
-<div class="w">
-<section id="que"><h2>Qué ofrecer según lo que te cuente</h2><p class="sub">Escucha primero. Según lo que diga, ofrece UN servicio (el que resuelve lo que más le duele). Los demás, como añadido al final.</p>
-<div class="diag" id="diag"></div></section>
-<section id="base" class="base"><h2>La llamada, en 5 pasos</h2><p class="sub">Vale para cualquier servicio. Dentro de cada servicio tienes su guion con las frases exactas.</p>
-<ol>
-<li><b>Saluda y di por qué llamas.</b> «Hola, soy [tu nombre], de Widy. Te llamo porque nos contestaste sobre… ¿Tienes cinco minutos?» Solo llamas a quien ya ha contestado o pedido información.</li>
-<li><b>Pregunta antes de ofrecer.</b> 2 o 3 preguntas sobre cómo trabaja hoy y qué le quita tiempo o clientes. Habla él el 70 % del tiempo.</li>
-<li><b>Repite su problema con sus palabras.</b> «O sea, que se os escapan los mensajes de la noche, ¿no?» Si dice que sí, ya tienes la venta encaminada.</li>
-<li><b>Ofrece una sola cosa, con precio claro.</b> Qué hacemos, un caso real y el precio sin rodeos (siempre «más IVA»).</li>
-<li><b>Pide el sí.</b> «¿Lo arrancamos?» y calla. Si dice que sí, avisa a Darío por WhatsApp en ese momento para que le mande la página de pago y el contrato mientras seguís hablando. Si duda: «¿Qué es lo que te hace dudar?», y responde solo a eso.</li>
-</ol></section>
-</div>
-<main class="w" id="main"></main>
-<div class="w">
-<section id="tabla"><h2>Tus comisiones de un vistazo</h2><p class="sub">Lo que cobras por cada cierre, a los 7 días de que pague el cliente.</p>
-<div class="scroll"><table class="tb" id="tb"><thead><tr><th>Servicio</th><th>El cliente paga</th><th>Tu comisión</th></tr></thead><tbody></tbody></table></div></section>
-<section id="como"><h2>Cómo funciona</h2><p class="sub">Tú no buscas clientes: te los paso yo. Tu trabajo es llamar y cerrar.</p>
+<nav><div class="w"><input id="q" type="search" placeholder="Buscar: llamadas, Instagram, concesionario…" aria-label="Buscar servicio"><div class="chips" id="nav"></div></div></nav>
+<section id="que" class="alt"><div class="w">
+<div class="sh"><div class="k">PASO 0</div><h2>Qué ofrecer según <em>lo que te cuente</em></h2><p>Escucha primero. Según lo que diga, ofrece UN servicio: el que resuelve lo que más le duele. Los demás, como añadido al final.</p></div>
+<div class="diag" id="diag"></div></div></section>
+<section id="base" class="call"><div class="w" style="position:relative">
+<div class="sh"><div class="k">VALE PARA TODO</div><h2>La llamada, <em>en 5 pasos</em></h2><p>Dentro de cada servicio tienes su guion con las frases exactas.</p></div>
+<div class="steps">
+<div><b>1</b><h4>Di por qué llamas</h4><p><q>Hola, soy [tu nombre], de Widy. Te llamo porque nos contestaste sobre… ¿Tienes cinco minutos?</q> Solo a quien ya ha contestado.</p></div>
+<div><b>2</b><h4>Pregunta antes de ofrecer</h4><p>2 o 3 preguntas sobre cómo trabaja hoy y qué le quita tiempo o clientes. Él habla el 70 %.</p></div>
+<div><b>3</b><h4>Repite su problema</h4><p><q>O sea, que se os escapan los mensajes de la noche, ¿no?</q> Si dice que sí, vas bien.</p></div>
+<div><b>4</b><h4>Una sola cosa, precio claro</h4><p>Qué hacemos, un caso real y el precio sin rodeos, siempre «más IVA».</p></div>
+<div><b>5</b><h4>Pide el sí y calla</h4><p><q>¿Lo arrancamos?</q> Si dice que sí, avisa a Darío para la página de pago y el contrato. Si duda: <q>¿qué te hace dudar?</q></p></div>
+</div></div></section>
+<main id="main"></main>
+<section id="tabla" class="alt"><div class="w">
+<div class="sh"><div class="k">RESUMEN</div><h2>Tus comisiones <em>de un vistazo</em></h2><p>Lo que cobras por cada cierre, a los 7 días de que pague el cliente.</p></div>
+<div class="tbw" style="overflow-x:auto"><table class="tb" id="tb"><thead><tr><th>SERVICIO</th><th>EL CLIENTE PAGA</th><th>TU COMISIÓN</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+<section id="como"><div class="w">
+<div class="sh"><div class="k">CÓMO FUNCIONA</div><h2>Tú llamas y cierras. <em>Lo demás es nuestro.</em></h2></div>
 <div class="how">
 <div><b>1. Te paso los contactos</b>Cada servicio tiene su lista de negocios que ya han contestado, han visto el vídeo o han pedido información.</div>
-<div><b>2. Llamas y cierras</b>Con el guion, la demo y la página de cada servicio. El contrato y el cobro los hace siempre Widy.</div>
+<div><b>2. Llamas y cierras</b>Con el guion, el ejemplo y la página de cada servicio. El contrato y el cobro los hace siempre Widy.</div>
 <div><b>3. Cobras en 7 días</b>Te pago la comisión a los 7 días de que pague el cliente, con tu factura.</div>
-</div></section>
-<section id="normas"><h2>Las normas</h2>
+</div></div></section>
+<section id="normas" class="alt"><div class="w">
+<div class="sh"><div class="k">LAS NORMAS</div><h2>Cinco reglas, <em>sin letra pequeña</em></h2></div>
 <ul class="n">
 <li><b>Sin descuentos.</b> Si cierras por debajo de estos precios, cobras la mitad de la comisión.</li>
 <li><b>Solo llamas a quien ya ha contestado.</b> Llamar en frío a un móvil sin permiso está prohibido; a los demás se les escribe primero un único mensaje.</li>
 <li><b>Las listas no salen de Widy.</b> Se trabajan desde la hoja o el panel que te comparto, sin copias.</li>
 <li><b>Cobra siempre Widy</b>, a la cuenta de Widy. Tú nunca cobras al cliente.</li>
 <li><b>La comisión es del cierre.</b> Las cuotas a partir del 4.º mes no llevan comisión.</li>
-</ul></section>
-</div>
-<footer><div class="w">Precios sin IVA. «Agencia» = rango orientativo de lo que se cobra en España por un trabajo parecido. Página interna para comerciales de Widy, no la mandes a clientes: a ellos, el enlace de cada servicio.</div></footer>
+</ul></div></section>
+<div class="end"><div class="w"><img src="/home/img/dario-cara.jpg" alt="Darío Pulido"><h2>¿Dudas con un cliente?</h2><p>Escríbeme antes, durante o después de la llamada. Si dice que sí, avísame en el momento y le mando la página de pago y el contrato.</p><a class="btn m" href="https://wa.me/34624869847" target="_blank" rel="noopener">Escribir a Darío por WhatsApp</a></div></div>
+<footer>Precios sin IVA. El precio de «agencia» es orientativo: lo que se suele cobrar en España por un trabajo parecido. Página interna para comerciales de Widy: al cliente mándale el enlace de cada servicio.</footer>
 <script src="datos.js"></script>
 <script>
 {
 const G=window.WIDY_G;
+const COL={empresas:'#0E9FBF',ia:'#FF6A2B',webs:'#1F5FF0',marketing:'#E39A0B',packs:'#17A267'};
+const I='/home/img/';
+const m=(...a)=>a.map(([f,t])=>`<div class="mm"><img src="${I}${f}" alt="${t}"></div>`).join('');
+const pc=(f,t)=>`<div class="pc"><img src="${I}${f}" alt="${t}"></div>`;
+const V={
+'software-a-medida':`<div class="il"><div class="tile"><div class="h">Pedidos de hoy</div><div class="r"><span>#2481 · Reformas Gil</span><b>En curso</b></div><div class="r"><span>#2482 · Talleres Ruiz</span><b>Listo</b></div><div class="r"><span>#2483 · Clínica Sol</span><b>Nuevo</b></div></div><div class="tile"><div class="r"><span>Horas ahorradas este mes</span><b>62 h</b></div></div></div>`,
+'agentes-de-ia-para-la-oficina':`<div class="il"><div class="tile"><div class="h">📎 escritura_compraventa.pdf</div><div class="r"><span>Comprador</span><b>M. López R.</b></div><div class="r"><span>DNI</span><b>✓ leído</b></div><div class="r"><span>Plazo modelo 600</span><b>30 días</b></div></div><div class="bub o">Expediente preparado. ¿Lo apruebas?<small>Agente · 09:14</small></div></div>`,
+'crm-propio':pc('concecrm-720.webp','Panel de un CRM hecho por Widy'),
+'hey-nora-para-concesionarios':m(['m-motovatio.webp','Web de Motovatio'],['m-plusauto.webp','Web de PlusAuto Motor']),
+'hey-nora-para-otros-negocios':`<div class="il"><div class="bub i">Hola! ¿Tenéis hueco el sábado para una revisión?<small>23:41</small></div><div class="bub o">¡Hola! Sí: a las 10:30 o a las 12:00. ¿Cuál te viene mejor?<small>Nora · 23:41</small></div><div class="bub i">10:30 perfecto<small>23:42</small></div><div class="bub o">Apuntado ✅ Te escribo el viernes para recordártelo.<small>Nora · 23:42</small></div></div>`,
+'agente-de-voz':`<div class="il"><div class="tile"><div class="h">📞 Llamada perdida · 14:02</div><div class="r"><span>Atendida por</span><b>Asistente</b></div></div><div class="bub o"><b>Resumen:</b> Laura, presupuesto para baño completo en Mairena. Prefiere que la llamen por la tarde. 612 xx xx xx<small>WhatsApp · 14:05</small></div></div>`,
+'reservas-online':m(['m-jyc.webp','Web de JYC Peluqueros']),
+'tienda-online':m(['m-fleury.webp','Tienda de La Fleury'],['m-carrusel.webp','Tienda de Modas Carrusel']),
+'web-para-negocio':m(['m-jyc.webp','Web de JYC Peluqueros'],['m-plusauto.webp','Web de PlusAuto']),
+'web-de-restaurante-o-bar':m(['m-trattoria.webp','Web de La Trattoria'],['m-kroquetas.webp','Web de restaurante']),
+'logo-y-marca':`<div class="il"><div class="lg"><img src="${I}clientes/b-fleury.webp" alt=""><img src="${I}clientes/b-carmela.webp" alt=""><img src="${I}clientes/b-trattoria.webp" alt=""><img src="${I}clientes/b-carrusel.webp" alt=""></div></div>`,
+'anuncios-en-facebook-e-instagram':`<div class="il big"><b>230</b><span>personas preguntaron por una moto en 12 días con los anuncios de Motovatio.</span></div>`,
+'contenido-para-redes':m(['m-lunares.webp','Contenido de tienda'],['m-carrusel.webp','Modas Carrusel']),
+'videos-para-anuncios':`<div class="il"><div class="play"><img src="${I}sector-motor-480.webp" alt="Vídeo de anuncio"></div></div>`,
+'ficha-de-google-y-resenas':`<div class="il"><div class="tile"><div class="h">Tu negocio · Sevilla</div><div><span class="stars">★★★★★</span> <b>4,8</b> · 127 reseñas</div><div class="r"><span>Abierto ahora</span><b style="color:#17A267">● 9:00–20:00</b></div></div><div class="bub i">«Trato de diez, volveré seguro»<small>Reseña nueva</small></div></div>`,
+'seo-local':`<div class="il"><div class="srch">🔍 peluquería en pino montano</div><div class="res"><small>tunegocio.es</small><b>Peluquería en Pino Montano · Cita hoy</b>Corte, color y mechas. Reserva online…</div></div>`,
+'fotos-de-producto':`<div class="il"><div class="play" style="box-shadow:none"><img src="${I}sector-moda-480.webp" alt="Foto de producto" style="aspect-ratio:4/3"></div></div>`,
+'pack-negocio-local':m(['m-kroquetas.webp','Web de restaurante'],['m-pyg.webp','Web de negocio']),
+'pack-tienda-que-vende':m(['m-bergere.webp','Tienda online'],['m-babyboo.webp','Tienda online'])
+};
+const EJ={'hey-nora-para-otros-negocios':1,'agente-de-voz':1,'software-a-medida':1,'agentes-de-ia-para-la-oficina':1,'ficha-de-google-y-resenas':1,'seo-local':1};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
-const slug=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const ph=t=>esc(t).replace(/\{nombre\}/g,'<span class="ph">nombre del cliente</span>').replace(/\[tu nombre\]/g,'<span class="ph">tu nombre</span>');
+const slug=n=>n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const ph=t=>esc(t).replace(/\{nombre\}/g,'<span class="ph2">nombre del cliente</span>').replace(/\[tu nombre\]/g,'<span class="ph2">tu nombre</span>');
 const ficha=x=>`<details class="more"><summary>Cómo venderlo y guion</summary><div class="fx">
 <div class="gu"><h4>Guion de la llamada</h4><ol>${(x.g||[]).map(l=>`<li>${ph(l)}</li>`).join('')}</ol><div class="cl">${esc(x.cierre)}</div><button class="cp" type="button">Copiar guion</button></div>
 <div><h4>Si te dice…</h4><div class="obj">${(x.obj||[]).map(([o,r])=>`<div><b>«${esc(o)}»</b>${esc(r)}</div>`).join('')}</div></div>
@@ -141,18 +265,20 @@ const ficha=x=>`<details class="more"><summary>Cómo venderlo y guion</summary><
 <div><h4>En qué consiste (lo que incluye)</h4><ul>${li(x.inc)}</ul></div>
 <div class="no"><h4>Lo que NO incluye (dilo claro)</h4><ul>${li(x.no)}</ul></div>
 </div></details>`;
-const row=x=>`<div class="row" id="${slug(x.n)}"><div class="info"><h3>${esc(x.n)}</h3><p class="for">${esc(x.f)}</p><p>${esc(x.d)}</p>${x.cs?`<div class="case">${esc(x.cs)}</div>`:''}${x.u?`<a class="go" href="${x.u}" target="_blank" rel="noopener">Ver la página para el cliente →</a>`:''}</div><div class="mk"><div class="k">Agencia</div><div class="v">${esc(x.mk)}</div></div><div><div class="k">Widy</div><div class="v">${esc(x.p)}<small>${esc(x.m)}</small></div></div><div class="cm"><div class="k">Tu comisión</div><div class="v">${esc(x.c)}</div></div>${ficha(x)}</div>`;
-document.getElementById('main').innerHTML=G.map(g=>`<section id="${g.id}"><h2>${esc(g.t)}</h2><p class="sub">${esc(g.s)}</p><div class="list">${g.p.map(row).join('')}</div></section>`).join('');
-document.getElementById('nav').innerHTML='<a href="#que">Qué ofrecer</a><a href="#base">La llamada</a>'+G.map(g=>`<a href="#${g.id}">${esc(g.t)}</a>`).join('')+'<a href="#tabla">Comisiones</a><a href="#como">Cómo funciona</a><a href="#normas">Normas</a>';
+const card=(x,c)=>{const s=slug(x.n);return `<article class="card" id="${s}" style="--c:${c}"><div class="cin"><div class="vis">${EJ[s]?'<span class="ex">ejemplo</span>':''}${V[s]||''}</div><div class="ct"><h3>${esc(x.n)}</h3><p class="for">${esc(x.f)}</p><p class="d">${esc(x.d)}</p>${x.cs?`<div class="case">${esc(x.cs)}</div>`:''}
+<div class="price"><div class="mk"><div class="k">AGENCIA</div><div class="v">${esc(x.mk)}</div></div><div><div class="k">WIDY</div><div class="v">${esc(x.p)}<small>${esc(x.m)}</small></div></div><div class="cm"><div class="k">TU COMISIÓN</div><div class="v">${esc(x.c)}</div></div></div>
+${x.u?`<div class="acts"><a class="go" href="${x.u}" target="_blank" rel="noopener">Ver la página para el cliente →</a></div>`:''}</div></div>${ficha(x)}</article>`};
+document.getElementById('main').innerHTML=G.map((g,i)=>`<section id="${g.id}" class="${i%2?'alt':''}"><div class="w"><div class="sh"><div class="k"><i style="background:${COL[g.id]}"></i>${String(i+1).padStart(2,'0')} · ${g.p.length} SERVICIOS</div><h2>${esc(g.t)}</h2><p>${esc(g.s)}</p></div><div class="list">${g.p.map(x=>card(x,COL[g.id])).join('')}</div></div></section>`).join('');
+document.getElementById('nav').innerHTML='<a href="#que">Qué ofrecer</a><a href="#base">La llamada</a>'+G.map(g=>`<a href="#${g.id}"><i style="background:${COL[g.id]}"></i>${esc(g.t)}</a>`).join('')+'<a href="#tabla">Comisiones</a><a href="#normas">Normas</a>';
 const D=[["No tiene web, solo redes","Web para negocio"],["Tienda que vende solo en local o por Instagram","Tienda online"],["Quiere web y clientes pero no puede pagar un montaje","Pack Negocio local"],["Tienda que quiere vender online en serio y no tiene tiempo","Pack Tienda que vende"],["Concesionario o compraventa que no da abasto con los mensajes","Hey Nora para concesionarios"],["Otro negocio que contesta las mismas preguntas todo el día por WhatsApp","Hey Nora para otros negocios"],["Se le escapan llamadas","Agente de voz"],["Le piden cita por WhatsApp o teléfono todo el rato","Reservas online"],["Manda presupuestos y no hace seguimiento","CRM propio"],["Tiene web pero nadie le encuentra en Google","Ficha de Google y reseñas"],["Quiere clientes ya y puede invertir en publicidad","Anuncios en Facebook e Instagram"],["Instagram parado, no tiene tiempo de publicar","Contenido para redes"],["Oficina con mucho papeleo y plazos","Agentes de IA para la oficina"],["Empresa con equipo que lo lleva todo en Excel","Software a medida"],["Restaurante con la carta en PDF","Web de restaurante o bar"]];
-document.getElementById('diag').innerHTML=D.map(([a,b])=>`<div><span>${esc(a)}</span><a href="#${slug(b)}">→ ${esc(b)}</a></div>`).join('');
-document.querySelector('#tb tbody').innerHTML=G.flatMap(g=>g.p).map(x=>`<tr><td><a href="#${slug(x.n)}">${esc(x.n)}</a></td><td>${esc(x.p)} ${esc(x.m)}</td><td>${esc(x.c)}</td></tr>`).join('');
-const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+document.getElementById('diag').innerHTML=D.map(([a,b])=>`<a href="#${slug(b)}"><span>${esc(a)}</span><b>${esc(b)}</b></a>`).join('');
+document.querySelector('#tb tbody').innerHTML=G.flatMap(g=>g.p.map(x=>`<tr><td><a href="#${slug(x.n)}"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${COL[g.id]};margin-right:8px"></i>${esc(x.n)}</a></td><td>${esc(x.p)} ${esc(x.m)}</td><td>${esc(x.c)}</td></tr>`)).join('');
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const idx=new Map(G.flatMap(g=>g.p).map(x=>[slug(x.n),norm([x.n,x.f,x.d,x.cs,...(x.sig||[]),...(x.inc||[]),...(x.q||[])].join(' '))]));
 document.getElementById('q').addEventListener('input',e=>{const v=norm(e.target.value.trim());let any=0;
-document.querySelectorAll('#main section').forEach(sec=>{let n=0;sec.querySelectorAll('.row').forEach(r=>{const ok=!v||v.split(/\s+/).every(w=>idx.get(r.id).includes(w));r.hidden=!ok;if(ok)n++});sec.hidden=!n;any+=n});
+document.querySelectorAll('#main section').forEach(sec=>{let n=0;sec.querySelectorAll('.card').forEach(r=>{const ok=!v||v.split(/\s+/).every(w=>idx.get(r.id).includes(w));r.hidden=!ok;if(ok)n++});sec.hidden=!n;any+=n});
 ['que','base'].forEach(i=>document.getElementById(i).hidden=!!v);
-let m=document.getElementById('none');if(!any){if(!m){m=document.createElement('p');m.id='none';m.className='none';document.getElementById('main').append(m)}m.textContent='No hay ningún servicio con «'+e.target.value+'». Prueba con otra palabra.'}else if(m)m.remove();
+let mm=document.getElementById('none');if(!any){if(!mm){mm=document.createElement('p');mm.id='none';mm.className='none w';document.getElementById('main').append(mm)}mm.textContent='No hay ningún servicio con «'+e.target.value+'». Prueba con otra palabra.'}else if(mm)mm.remove();
 if(v)document.getElementById('main').scrollIntoView({block:'start'})});
 document.addEventListener('click',e=>{
 const b=e.target.closest('.cp');if(b){const t=[...b.parentElement.querySelectorAll('li')].map((l,i)=>(i+1)+'. '+l.textContent).join('\n');navigator.clipboard.writeText(t).then(()=>{b.textContent='Copiado ✓';setTimeout(()=>b.textContent='Copiar guion',1500)}).catch(()=>{});return}
