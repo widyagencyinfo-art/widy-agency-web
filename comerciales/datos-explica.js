@@ -127,12 +127,12 @@ como:["Le hacemos la web completa (la misma de «Web para negocio»).","Le lleva
 si:["Avisa a Darío: página de pago y contrato.","Paga el primer mes (299 €).","Nos manda su información y fotos. Montamos la web y arrancamos los anuncios."],
 cli:["Su información y fotos","Su tarjeta en Meta para el gasto de anuncios","Atender a los contactos que entran"],
 gana:["Empezar ya sin un pago grande","Web + clientes en un solo servicio","Ver en un panel cada contacto que entra"],
-faq:[["¿La web es suya?","Es suya mientras pague la cuota. Si la quiere en propiedad, se le vende aparte."],["¿El gasto en Meta va incluido?","No, lo paga el cliente aparte."],["¿Cuánto ganas?","60 € por cada cierre (el 20 % de lo que paga al empezar), y 60 € más de bono por cada 3 que cierres de este servicio. Y mientras siga pagando, 30 € (40 € desde el 4.º mes) al mes del 2.º al 12.º mes."]]},
+faq:[["¿La web es suya?","Es suya mientras pague la cuota. Si la quiere en propiedad, se le vende aparte."],["¿El gasto en Meta va incluido?","No, lo paga el cliente aparte."],["¿Cuánto ganas?","100 € por cada cierre, y 100 € más de bono por cada 3 que cierres de este servicio. Y mientras siga pagando, 30 € (40 € desde el 4.º mes) al mes del 2.º al 12.º mes."]]},
 "pack-tienda-que-vende":{
 pb:"Una tienda online sola no vende si nadie la visita. Muchas tiendas no tienen tiempo de publicar ni de hacer anuncios.",
 como:["Le montamos la tienda online completa.","Cada mes le preparamos contenido: fotos y publicaciones.","Le llevamos los anuncios que llevan gente a la tienda.","Todo en una cuota, sin pagar montaje: 490 € los 3 primeros meses y 590 € desde el 4.º."],
 si:["Avisa a Darío: página de pago y contrato.","Paga el primer mes (490 €).","Nos manda sus productos y montamos la tienda, el contenido y los anuncios."],
 cli:["Sus productos con fotos y precios","Pagar su plan de Shopify y el gasto de Meta","Preparar los pedidos que entren"],
 gana:["Tienda, contenido y anuncios sin preocuparse de nada","Empezar sin un pago grande"],
-faq:[["¿Garantizamos ventas?","No. Lo que hacemos es poner todo lo necesario para que entren visitas."],["¿Qué paga aparte?","El plan de Shopify y el dinero de los anuncios en Meta."],["¿Cuánto ganas?","98 € por cada cierre (el 20 % de lo que paga al empezar), y 98 € más de bono por cada 3 que cierres de este servicio. Y mientras siga pagando, 49 € (59 € desde el 4.º mes) al mes del 2.º al 12.º mes."]]}
+faq:[["¿Garantizamos ventas?","No. Lo que hacemos es poner todo lo necesario para que entren visitas."],["¿Qué paga aparte?","El plan de Shopify y el dinero de los anuncios en Meta."],["¿Cuánto ganas?","150 € por cada cierre, y 150 € más de bono por cada 3 que cierres de este servicio. Y mientras siga pagando, 49 € (59 € desde el 4.º mes) al mes del 2.º al 12.º mes."]]}
 };

@@ -160,7 +160,7 @@ obj:[["Se nota que es IA.","Te enseño ejemplos antes; si no te convence, no lo 
 g:["¿Tienes fotos buenas de tus productos para la tienda?","Si quieres, te enseño ejemplos de cómo quedan con fondo limpio o sobre modelo. Son 99 € por 20 fotos."],
 cierre:"Solo como añadido de tienda online, y con ejemplo delante."}]},
 {id:"packs",t:"Packs al mes",s:"Para quien prefiere no pagar montaje: todo junto en una cuota, con plan de 3 meses. Los 3 primeros meses a precio de lanzamiento; desde el 4.º, precio normal.",p:[
-{n:"Pack Negocio local",f:"Restaurantes, peluquerías y negocios de servicios.",d:"Web + anuncios en Facebook e Instagram + panel con sus contactos.",cs:"",mk:"1.000–2.000 € + 400–800 €/mes",p:"299 €/mes",m:"399 €/mes desde el 4.º mes",c:"60 €",cm:"30 €/mes (40 € desde el 4.º)",u:"",
+{n:"Pack Negocio local",f:"Restaurantes, peluquerías y negocios de servicios.",d:"Web + anuncios en Facebook e Instagram + panel con sus contactos.",cs:"",mk:"1.000–2.000 € + 400–800 €/mes",p:"299 €/mes",m:"399 €/mes desde el 4.º mes",c:"100 €",cm:"30 €/mes (40 € desde el 4.º)",u:"",
 inc:["Web completa (la misma de «Web para negocio»)","Gestión de anuncios en Facebook e Instagram","Panel con los contactos que entran","Sin pago de montaje"],
 no:["El gasto en Meta (lo paga el cliente)","La web es suya mientras pague la cuota; si la quiere en propiedad, se le vende aparte"],
 sig:["Quiere web Y clientes, pero no puede pagar un montaje de golpe"],
@@ -169,7 +169,7 @@ arg:"Es la forma de empezar sin pagar 1.000 € de golpe. Explícale claro que d
 obj:[["¿Por qué sube en el 4.º mes?","Los 3 primeros son de lanzamiento. A los 3 meses lo vemos con datos y decides si sigues."]],
 g:["¿Prefieres pagar la web de una vez o todo en una cuota?","Con el pack tienes web, anuncios y un panel con tus contactos por 299 € al mes los 3 primeros meses, y 399 € después. ¿Te encaja?"],
 cierre:"Primer mes al firmar."},
-{n:"Pack Tienda que vende",f:"Tiendas de moda y comercios.",d:"Tienda online + contenido cada mes + anuncios en Facebook e Instagram.",cs:"",mk:"2.000–7.000 € + 600–1.200 €/mes",p:"490 €/mes",m:"590 €/mes desde el 4.º mes",c:"98 €",cm:"49 €/mes (59 € desde el 4.º)",u:"",
+{n:"Pack Tienda que vende",f:"Tiendas de moda y comercios.",d:"Tienda online + contenido cada mes + anuncios en Facebook e Instagram.",cs:"",mk:"2.000–7.000 € + 600–1.200 €/mes",p:"490 €/mes",m:"590 €/mes desde el 4.º mes",c:"150 €",cm:"49 €/mes (59 € desde el 4.º)",u:"",
 inc:["Tienda online completa","Contenido cada mes (fotos y publicaciones)","Gestión de anuncios","Sin pago de montaje"],
 no:["El gasto en Meta y el plan de Shopify (los paga la tienda)","Garantizar ventas"],
 sig:["Quiere vender online en serio y no tiene tiempo para nada"],
