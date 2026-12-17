@@ -154,3 +154,21 @@ body.nl-abierta .fab, body.nl-abierta #waFabWeb { opacity: 0; pointer-events: no
   .nl-p{font-size:.98rem;margin-bottom:18px}
 }
 @media(prefers-reduced-motion:reduce){.nl-k::before,.nl-go::after{animation:none}}
+
+/* =====================================================================
+   MÓVIL (17-dic-2026): barrita abajo en vez de ventana que tapa la página.
+   El JS la coloca encima de la barra fija de abajo (Boceto gratis / WhatsApp) para no taparla.
+   ===================================================================== */
+.nl-bar{position:fixed;left:12px;right:12px;bottom:16px;z-index:900;display:flex;align-items:stretch;min-height:52px;border-radius:18px;overflow:hidden;
+  background:linear-gradient(135deg,#12265E 0%,#071230 100%);border:1px solid rgba(156,198,255,.25);box-shadow:0 16px 40px -14px rgba(4,10,28,.7);
+  font-family:var(--f-body,'Geist',system-ui,sans-serif);color:#fff;opacity:0;transform:translateY(20px);transition:opacity .3s ease,transform .4s cubic-bezier(.22,1,.36,1)}
+.nl-bar.on{opacity:1;transform:none}
+.nl-bar-go{flex:1;display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:8px 6px 8px 14px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.nl-bar-t{display:flex;flex-direction:column;min-width:0;font-family:var(--f-head,'Figtree',sans-serif);font-weight:700;font-size:.92rem;line-height:1.2;letter-spacing:-.02em}
+.nl-bar-t em{font-style:normal;color:#9CC6FF}
+.nl-bar-t small{font-family:var(--f-body,'Geist',system-ui,sans-serif);font-weight:400;font-size:.74rem;color:#A9BBEA;letter-spacing:0}
+.nl-bar-b{flex-shrink:0;padding:8px 12px;border-radius:999px;background:#1F5FF0;font-size:.82rem;font-weight:600}
+.nl-bar-x{flex-shrink:0;display:grid;place-items:center;width:40px;padding:0;border:0;background:none;color:#A9BBEA;cursor:pointer}
+.nl-bar-x svg{width:16px;height:16px}
+.nl-bar button:focus-visible{outline:2px solid #9CC6FF;outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){.nl-bar{transition:none}}

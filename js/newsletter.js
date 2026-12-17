@@ -3,6 +3,9 @@
      Sale a los 2 s centrada, con el fondo oscurecido y la página bloqueada: solo se quita con la X
      (o con Esc). Clic fuera NO la cierra.
    - Si la cierras no vuelve en 14 días; si te apuntas, no vuelve nunca (se guarda en este navegador).
+   - 17-dic: en el MÓVIL ya no sale la ventana que tapa la página (Google penaliza esas ventanas en móvil
+     y en un mes no se apuntó nadie). Sale una barrita abajo, encima de los botones fijos, que no
+     bloquea nada; si tocan «Apuntarme», entonces se abre la ventana con el formulario.
    - El correo va a /api/newsletter (tabla `suscriptores` del Widy Panel, tienda «widy»). */
 (function () {
   var CLAVE = 'widy-newsletter';
@@ -24,8 +27,32 @@
     quitaDisparadores();
     if (!document.querySelector('link[href="/css/newsletter.css"]')) {
       var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/css/newsletter.css';
-      l.onload = monta; document.head.appendChild(l);
-    } else { monta(); }
+      l.onload = primero; document.head.appendChild(l);
+    } else { primero(); }
+  }
+
+  function primero() { (matchMedia('(max-width: 640px)').matches ? barra : monta)(); }
+
+  // Móvil: barrita que no tapa la página ni la bloquea
+  function barra() {
+    var b = document.createElement('div');
+    b.className = 'nl-bar'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Newsletter de Widy');
+    b.innerHTML =
+      '<button type="button" class="nl-bar-go"><span class="nl-bar-t">Ideas para <em>vender más</em><small>Un correo al mes · gratis</small></span>' +
+        '<span class="nl-bar-b">Apuntarme</span></button>' +
+      '<button type="button" class="nl-bar-x" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
+    // se coloca justo encima de la barra fija de abajo («Boceto gratis» / WhatsApp), sin taparla
+    var tapa = 0;
+    document.querySelectorAll('.cta-bar, .tp-dock, .fab, #waFabWeb').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.height && r.bottom > innerHeight - 160 && r.top < innerHeight) tapa = Math.max(tapa, innerHeight - r.top);
+    });
+    b.style.bottom = (tapa + 10) + 'px';
+    document.body.appendChild(b);
+    requestAnimationFrame(function () { b.classList.add('on'); });
+    function quita() { b.classList.remove('on'); setTimeout(function () { b.remove(); }, 300); }
+    b.querySelector('.nl-bar-x').addEventListener('click', function () { guarda(String(Date.now())); quita(); });
+    b.querySelector('.nl-bar-go').addEventListener('click', function () { quita(); monta(); });
   }
 
   function monta() {
