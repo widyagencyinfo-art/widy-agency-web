@@ -21,3 +21,26 @@ window.WIDY_S={
 "pack-negocio-local":{s:"Todo junto en una cuota al mes: la web, los anuncios y un panel para ver los contactos que entran. Sin pagar el montaje de golpe.",ej:"Un bar quiere web y que le entren reservas, pero no tiene 1.000 € para pagar de una vez. Con el pack paga 299 € al mes y empieza ya.",gl:[["Cuota","Lo que se paga cada mes."],["Precio de lanzamiento","Los 3 primeros meses más baratos; desde el 4.º, precio normal."]]},
 "pack-tienda-que-vende":{s:"Para la tienda que quiere vender por internet en serio: le hacemos la tienda online, le llevamos las redes y le hacemos los anuncios. Todo en una cuota al mes.",ej:"Una boutique quiere vender online pero no tiene tiempo para nada. Con el pack tiene la tienda, publicaciones cada semana y anuncios que llevan gente a la tienda.",gl:[["Tienda que vende","Tienda + contenido + anuncios: lo necesario para que entren visitas, no solo la tienda."]]}
 };
+// Sectores: id → [icono, nombre]. WIDY_SM: servicio → sectores donde mejor encaja (el primero, el que más).
+window.WIDY_SEC={conces:['🚗','Concesionarios y compraventas'],moda:['👗','Tiendas de ropa y regalos'],rest:['🍽️','Restaurantes y bares'],pelu:['💇','Peluquerías y estética'],clin:['🩺','Clínicas, dentistas y fisios'],inmo:['🏠','Inmobiliarias'],gest:['📑','Gestorías y asesorías'],ref:['🔨','Reformas y construcción'],taller:['🔧','Talleres'],acad:['🎓','Academias y autoescuelas'],emp:['🏢','Empresas con equipo (10+ personas)']};
+window.WIDY_SM={
+"software-a-medida":["emp","ref","gest","inmo"],
+"agentes-de-ia-para-la-oficina":["gest","emp","inmo"],
+"crm-propio":["inmo","ref","taller","gest","acad"],
+"hey-nora-para-concesionarios":["conces"],
+"hey-nora-para-otros-negocios":["clin","acad","inmo","pelu","taller"],
+"agente-de-voz":["taller","ref","clin","rest"],
+"reservas-online":["pelu","clin","rest"],
+"tienda-online":["moda"],
+"web-para-negocio":["ref","taller","clin","pelu","acad","gest","inmo"],
+"web-de-restaurante-o-bar":["rest"],
+"logo-y-marca":["moda","rest","pelu","ref"],
+"anuncios-en-facebook-e-instagram":["moda","conces","rest","inmo","acad","clin"],
+"contenido-para-redes":["moda","rest","pelu"],
+"videos-para-anuncios":["conces","moda","inmo"],
+"ficha-de-google-y-resenas":["rest","pelu","clin","taller","ref"],
+"seo-local":["ref","clin","taller","gest","acad"],
+"fotos-de-producto":["moda"],
+"pack-negocio-local":["rest","pelu","clin","taller","ref"],
+"pack-tienda-que-vende":["moda"]
+};

@@ -212,7 +212,7 @@ details.more>summary:focus-visible{outline:2px solid var(--blue);outline-offset:
 .pg summary::-webkit-details-marker{display:none}
 .pg summary:after{content:"Ver respuesta";flex:none;font:600 12.5px var(--body);color:var(--blue);background:var(--ice);padding:5px 10px;border-radius:99px}
 .pg details[open] summary:after{content:"Ocultar"}
-.pg p{margin:0;padding:0 18px 16px;font-size:15.5px;animation:pin .35s var(--ease)}.pg p:before{content:"Tú: ";font-weight:700;color:var(--blue)}
+.pg p{margin:0;padding:0 18px 16px;font-size:15.5px;animation:pin .35s var(--ease)}.pg p:not(.na):before{content:"Tú: ";font-weight:700;color:var(--blue)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.two h5{margin:0 0 10px;font:700 12.5px var(--mono);letter-spacing:.05em;color:var(--mut)}
 .gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}.gl div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.45}.gl b{display:block;font:700 16px var(--head);margin-bottom:2px}
 .pnav{display:flex;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
@@ -220,6 +220,34 @@ details.more>summary:focus-visible{outline:2px solid var(--blue);outline-offset:
 .pnav .nx{background:var(--ink);border-color:var(--ink);color:#fff;margin-left:auto}
 .pnav button:disabled{visibility:hidden}
 .pnav button,.tl-btns button{white-space:nowrap}
+.secs .sh{margin-bottom:22px}
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.sg button{display:flex;align-items:center;gap:14px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px 16px 12px 12px;cursor:pointer;font:700 16px/1.25 var(--head);color:var(--ink);min-height:70px;transition:transform .3s var(--ease),box-shadow .3s,background .25s,color .25s}
+.sg button .e{font-size:24px;width:46px;height:46px;border-radius:14px;background:var(--paper);display:grid;place-items:center;flex:none;transition:background .25s}
+.sg button small{display:block;font:500 13px var(--body);color:var(--mut);margin-top:3px}
+.sg button:hover{transform:translateY(-3px);box-shadow:0 18px 36px -24px rgba(7,18,48,.45)}
+.sg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 18px 36px -18px rgba(7,18,48,.6)}
+.sg button[aria-pressed=true] .e{background:rgba(255,255,255,.12)}.sg button[aria-pressed=true] small{color:var(--sky)}
+.sx{display:flex;flex-wrap:wrap;gap:6px}
+.sc{border:1px solid var(--line);background:#fff;border-radius:99px;padding:0 11px;min-height:32px;font:600 13px var(--head);color:#26314f;cursor:pointer;transition:background .2s,color .2s}
+.sc:hover,.sc:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff}
+.pane .sx{margin:-4px 0 16px}.pane .sx .sc{min-height:38px;font-size:14px;padding:0 14px}
+#sbar{display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:14px;padding:6px 6px 6px 16px;font:600 14.5px var(--head)}
+#sbar span{flex:1}#sbar button{border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:10px;min-height:38px;padding:0 14px;font:700 14px var(--head);cursor:pointer}
+.xp{display:grid;gap:16px}
+.pbx{position:relative;background:linear-gradient(135deg,#FFF3EC,#FFF9F5);border:1px solid #FFD9C6;border-radius:20px;padding:20px 22px 20px 22px;font-size:16.5px;line-height:1.6;color:#4a2412}
+.pbx b{display:block;font:700 12.5px var(--mono);letter-spacing:.06em;color:#C2410C;margin-bottom:4px}
+.xb{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px}
+.xb>h5{margin:0 0 14px;font:800 17px var(--head);display:flex;align-items:center;gap:10px}.xb>h5 i{font-style:normal;font-size:20px}
+.tlx{list-style:none;counter-reset:t;padding:0;margin:0}
+.tlx li{counter-increment:t;position:relative;padding:0 0 16px 46px;font-size:15.5px;line-height:1.55}
+.tlx li:before{content:counter(t);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 14px var(--head);box-shadow:0 0 0 5px var(--ice)}
+.tlx li:after{content:"";position:absolute;left:14px;top:32px;bottom:2px;width:2px;background:var(--ice)}
+.tlx li:last-child{padding-bottom:0}.tlx li:last-child:after{display:none}
+.tlx.g li:before{background:#17A267;box-shadow:0 0 0 5px #E7F8EF}.tlx.g li:after{background:#E7F8EF}
+.x2{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}.x2>div{display:grid;gap:16px;align-content:start}
+.xb ul{margin:0;padding-left:18px;font-size:15.5px}.xb li{margin:5px 0}
+.xb.gn{background:linear-gradient(135deg,#ECFBF3,#F7FDF9);border-color:#C9EFD9}
 /* tabla */
 .tbw{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
 .tb{width:100%;border-collapse:collapse;font-size:15px}
@@ -239,7 +267,7 @@ footer{background:var(--n0);color:#7f8cb5;font-size:13px;padding:0 0 30px;text-a
 .none{padding:24px 0;color:var(--mut)}
 [hidden]{display:none!important}
 @media(max-width:980px){.hgrid{grid-template-columns:1fr;gap:28px}.wall{height:auto;flex-direction:column;gap:12px;margin:0 -22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.col{flex:none;flex-direction:row;width:max-content;gap:12px;margin:0!important;animation-name:rowX}.col:nth-child(3){display:none}.shot{width:128px}.steps{grid-template-columns:1fr 1fr}.rules{grid-template-columns:1fr 1fr}.wl{grid-template-columns:1fr 1fr}.start{grid-template-columns:1fr}.hbg:after{background:linear-gradient(0deg,rgba(4,10,28,.9),rgba(4,10,28,.6))}}
-@media(max-width:720px){.who span{display:none}.cin{grid-template-columns:1fr}.vis{min-height:220px}.fx{padding:4px 14px 18px}.two{grid-template-columns:1fr}.tele{padding:20px 18px}.pnav span{display:none}.tl-prev,.tl-next{flex:1 1 0;padding:0 12px!important}.cp{width:100%}.say{padding:18px 18px 18px 50px;font-size:16px}.say:before{left:12px}.cin{grid-template-columns:1fr}.vis{min-height:300px}.wl{grid-template-columns:1fr}.words{padding:22px 18px}.ct{padding:20px 18px 18px}details.more>summary{padding:14px 18px}.how{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.price{gap:6px;grid-template-columns:1fr 1fr}.price>div{padding:10px}.price .mk{grid-column:1/-1}.price .v{font-size:16px}section{padding:52px 0}.who span{display:none}.rules b{font-size:28px}.rules div{padding:16px}.hero h1{font-size:44px}.tb th,.tb td{padding:10px 12px}}
+@media(max-width:720px){.who span{display:none}.cin{grid-template-columns:1fr}.vis{min-height:220px}.fx{padding:4px 14px 18px}.two,.x2{grid-template-columns:1fr}.xb{padding:16px}.tele{padding:20px 18px}.pnav span{display:none}.tl-prev,.tl-next{flex:1 1 0;padding:0 12px!important}.cp{width:100%}.say{padding:18px 18px 18px 50px;font-size:16px}.say:before{left:12px}.cin{grid-template-columns:1fr}.vis{min-height:300px}.wl{grid-template-columns:1fr}.words{padding:22px 18px}.ct{padding:20px 18px 18px}details.more>summary{padding:14px 18px}.how{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.price{gap:6px;grid-template-columns:1fr 1fr}.price>div{padding:10px}.price .mk{grid-column:1/-1}.price .v{font-size:16px}section{padding:52px 0}.who span{display:none}.rules b{font-size:28px}.rules div{padding:16px}.hero h1{font-size:44px}.tb th,.tb td{padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}
 </style></head><body>
 <header class="hero">
@@ -266,13 +294,13 @@ footer{background:var(--n0);color:#7f8cb5;font-size:13px;padding:0 0 30px;text-a
 </div>
 <div class="logos"><p>Ya trabajan con nosotros</p><div class="mq"><div class="mqt"><span class="lgo"><img src="/home/img/clientes/fleury.webp" alt="La Fleury"></span><span class="lgo"><img src="/home/img/clientes/carmela.webp" alt="La Carmela"></span><span class="lgo"><img src="/home/img/clientes/carrusel.webp" alt="Modas Carrusel"></span><span class="lgo"><img src="/home/img/clientes/motovatio.svg" alt="Motovatio"></span><span class="lgo"><img src="/home/img/clientes/trattoria.webp" alt="La Trattoria"></span><span class="lgo"><img src="/home/img/clientes/boutique.webp" alt="La Boutique"></span><span class="lgo"><img src="/home/img/clientes/elena.webp" alt="Elena"></span><span class="lgo"><img src="/home/img/clientes/cuore.svg" alt="Cuore"></span><span class="lgo"><img src="/home/img/clientes/bonitakids.svg" alt="Bonita Kids"></span><span class="lgo"><img src="/home/img/clientes/fleury.webp" alt="La Fleury"></span><span class="lgo"><img src="/home/img/clientes/carmela.webp" alt="La Carmela"></span><span class="lgo"><img src="/home/img/clientes/carrusel.webp" alt="Modas Carrusel"></span><span class="lgo"><img src="/home/img/clientes/motovatio.svg" alt="Motovatio"></span><span class="lgo"><img src="/home/img/clientes/trattoria.webp" alt="La Trattoria"></span><span class="lgo"><img src="/home/img/clientes/boutique.webp" alt="La Boutique"></span><span class="lgo"><img src="/home/img/clientes/elena.webp" alt="Elena"></span><span class="lgo"><img src="/home/img/clientes/cuore.svg" alt="Cuore"></span><span class="lgo"><img src="/home/img/clientes/bonitakids.svg" alt="Bonita Kids"></span></div></div></div>
 </header>
-<nav><div class="w"><input id="q" type="search" placeholder="Buscar: llamadas, Instagram, concesionario…" aria-label="Buscar servicio"><div class="chips" id="nav"></div></div></nav>
+<nav><div class="w"><input id="q" type="search" placeholder="Buscar: llamadas, Instagram, concesionario…" aria-label="Buscar servicio"><div class="chips" id="nav"></div><div id="sbar" hidden><span></span><button type="button" id="sx">Ver todos ✕</button></div></div></nav>
 <section id="empieza"><div class="w">
 <div class="sh"><div class="k">EMPIEZA AQUÍ</div><h2>¿Nunca has vendido esto? <em>Es más fácil de lo que parece.</em></h2><p>No tienes que saber cómo se hace una web ni qué es la inteligencia artificial. Solo tienes que escuchar qué le pasa al negocio y ofrecerle lo que lo arregla. El trabajo lo hacemos nosotros.</p></div>
 <div class="start">
 <div><b>1</b><h3>Escucha qué le pasa</h3><p>Pregúntale cómo le llegan los clientes y qué le quita más tiempo. Casi siempre te dirá una de las situaciones de «Qué ofrecer».</p></div>
-<div><b>2</b><h3>Abre ese servicio</h3><p>Lee «Qué es» y el ejemplo: con eso ya sabes explicarlo. Debajo tienes el precio y lo que ganas tú.</p></div>
-<div><b>3</b><h3>Sigue el guion</h3><p>Pulsa «Cómo vendérselo, paso a paso»: preguntas, guion de la llamada y qué contestar si te pone pegas.</p></div>
+<div><b>2</b><h3>Abre ese servicio</h3><p>Lee «Qué es» y el ejemplo. Luego pulsa «Entiéndelo bien»: ahí está cómo funciona paso a paso, qué pasa cuando dice que sí y las dudas típicas.</p></div>
+<div><b>3</b><h3>Sigue el guion</h3><p>En las siguientes pestañas: qué preguntarle, el guion de la llamada frase a frase y qué contestar si te pone pegas.</p></div>
 </div>
 <div class="words"><h3>Las palabras que vas a oír</h3><p>Para que nada te suene a chino.</p><div class="wl">
 <div><b>Cierre</b>Cuando el cliente dice que sí y paga. Ahí ganas tu comisión.</div>
@@ -297,6 +325,9 @@ footer{background:var(--n0);color:#7f8cb5;font-size:13px;padding:0 0 30px;text-a
 <div><b>4</b><h4>Una sola cosa, precio claro</h4><p>Qué hacemos, un caso real y el precio sin rodeos, siempre «más IVA».</p></div>
 <div><b>5</b><h4>Pide el sí y calla</h4><p><q>¿Lo arrancamos?</q> Si dice que sí, avisa a Darío para la página de pago y el contrato. Si duda: <q>¿qué te hace dudar?</q></p></div>
 </div></div></section>
+<section id="sectores" class="secs"><div class="w">
+<div class="sh"><div class="k">POR SECTOR</div><h2>¿A quién vas a llamar? <em>Elige el sector.</em></h2><p>Pulsa el tipo de negocio y verás solo los servicios que le puedes ofrecer. Vuelve a pulsarlo para verlos todos.</p></div>
+<div class="sg" id="sg"></div></div></section>
 <main id="main"></main>
 <section id="tabla" class="alt"><div class="w">
 <div class="sh"><div class="k">RESUMEN</div><h2>Tus comisiones <em>de un vistazo</em></h2><p>Lo que cobras por cada cierre, a los 7 días de que pague el cliente.</p></div>
@@ -320,7 +351,7 @@ footer{background:var(--n0);color:#7f8cb5;font-size:13px;padding:0 0 30px;text-a
 </ul></div></section>
 <div class="end"><div class="w"><img src="/home/img/dario-cara.jpg" alt="Darío Pulido"><h2>¿Dudas con un cliente?</h2><p>Escríbeme antes, durante o después de la llamada. Si dice que sí, avísame en el momento y le mando la página de pago y el contrato.</p><a class="btn m" href="https://wa.me/34624869847" target="_blank" rel="noopener">Escribir a Darío por WhatsApp</a></div></div>
 <footer>Precios sin IVA. El precio de «agencia» es orientativo: lo que se suele cobrar en España por un trabajo parecido. Página interna para comerciales de Widy: al cliente mándale el enlace de cada servicio.</footer>
-<script src="datos.js"></script><script src="datos-simple.js"></script>
+<script src="datos.js"></script><script src="datos-simple.js"></script><script src="datos-explica.js"></script>
 <script>
 {
 const G=window.WIDY_G;
@@ -354,37 +385,48 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
 const slug=n=>n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const ph=t=>esc(t).replace(/\{nombre\}/g,'<span class="ph2">nombre del cliente</span>').replace(/\[tu nombre\]/g,'<span class="ph2">tu nombre</span>');
-const ficha=(x,e)=>{const P=[
-['A quién','¿A quién se lo ofreces?','Si el negocio cumple alguna de estas cosas, es buen candidato.',`<ul class="chk">${li(x.sig)}</ul>`],
+const ficha=(x,e)=>{const X=(window.WIDY_X||{})[slug(x.n)];const P=[];
+if(X)P.push(['Entiéndelo','Entiende bien este servicio','Léelo una vez con calma: con esto sabrás explicarlo y contestar las dudas.',`<div class="xp"><div class="pbx"><b>EL PROBLEMA QUE LE ARREGLAS</b>${esc(X.pb)}</div><div class="xb"><h5><i>⚙️</i>Cómo funciona, paso a paso</h5><ol class="tlx">${li(X.como)}</ol></div><div class="x2"><div><div class="xb"><h5><i>🤝</i>Qué pasa cuando dice que sí</h5><ol class="tlx g">${li(X.si)}</ol></div></div><div><div class="xb"><h5><i>📦</i>Lo que tiene que poner el cliente</h5><ul>${li(X.cli)}</ul></div><div class="xb gn"><h5><i>🏆</i>Lo que consigue</h5><ul>${li(X.gana)}</ul></div></div></div><div class="xb"><h5><i>💬</i>Dudas que te pueden surgir</h5><div class="pg">${X.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p class="na">${esc(a)}</p></details>`).join('')}</div></div></div>`]);
+P.push(
+['A quién','¿A quién se lo ofreces?','Sectores donde mejor funciona (pulsa uno para ver qué más le puedes ofrecer) y señales de que le hace falta.',`<div class="sx">${chips(slug(x.n))}</div><ul class="chk">${li(x.sig)}</ul>`],
 ['Qué preguntar','Pregúntale esto antes de ofrecer nada','Escucha la respuesta: te dice si de verdad le hace falta.',`<ul class="chk qq">${li(x.q)}</ul>`],
 ['Cómo explicarlo','Explícaselo con estas palabras','Dilo a tu manera, pero con esta idea.',`<div class="say">${esc(x.arg)}</div>`],
 ['Guion','Modo llamada: el guion, frase a frase','Ábrelo durante la llamada y pulsa «Siguiente» a medida que hablas. Cambia lo que está en amarillo.',`<div class="tele" data-i="0"><div class="tl-top"><span class="tl-n"></span><span>${esc(x.n).toUpperCase()}</span></div><div class="tl-bar"><i></i></div><div class="tl-line"></div><div class="tl-btns"><button type="button" class="tl-prev">← Anterior</button><button type="button" class="tl-next">Siguiente frase →</button><button class="cp" type="button">Copiar guion</button></div><div class="cl"><b>Para cerrar:</b> ${esc(x.cierre)}</div><details class="tl-all"><summary>Ver el guion entero</summary><ol>${(x.g||[]).map(l=>`<li>${ph(l)}</li>`).join('')}</ol></details></div>`],
 ['Si pone pegas','Si te pone pegas','Pulsa lo que te diga y verás qué contestarle.',`<div class="pg">${(x.obj||[]).map(([o,r])=>`<details><summary>«${esc(o)}»</summary><p>${esc(r)}</p></details>`).join('')}</div>`],
-['Qué incluye','Qué le damos y qué no','Dilo claro desde el principio para que luego no haya sorpresas.',`<div class="two"><div><h5>SÍ INCLUYE</h5><ul class="chk">${li(x.inc)}</ul></div><div><h5>NO INCLUYE</h5><ul class="chk nn">${li(x.no)}</ul></div></div>`]];
+['Qué incluye','Qué le damos y qué no','Dilo claro desde el principio para que luego no haya sorpresas.',`<div class="two"><div><h5>SÍ INCLUYE</h5><ul class="chk">${li(x.inc)}</ul></div><div><h5>NO INCLUYE</h5><ul class="chk nn">${li(x.no)}</ul></div></div>`]);
 if(e&&e.gl&&e.gl.length)P.push(['Palabras raras','Palabras que te puedes encontrar','Por si el cliente las dice o te salen en la página.',`<div class="gl">${e.gl.map(([w,d])=>`<div><b>${esc(w)}</b>${esc(d)}</div>`).join('')}</div>`]);
-return `<details class="more"><summary>Cómo vendérselo, paso a paso (con guion)</summary><div class="fx"><div class="tabs" role="tablist">${P.map((p,i)=>`<button type="button" role="tab" aria-selected="${!i}" data-t="${i}"><i>${i+1}</i>${p[0]}</button>`).join('')}</div>${P.map((p,i)=>`<div class="pane${i?'':' on'}" role="tabpanel"><h4>${p[1]}</h4><p class="hint">${p[2]}</p>${p[3]}</div>`).join('')}<div class="pnav"><button type="button" class="pv" disabled>← Anterior</button><button type="button" class="nx">Siguiente<span>: ${P[1][0]}</span> →</button></div></div></details>`};
-const SS=window.WIDY_S||{};
-const card=(x,c)=>{const s=slug(x.n),e=SS[s]||{};return `<article class="card" id="${s}" style="--c:${c}"><div class="cin"><div class="vis">${EJ[s]?'<span class="ex">ejemplo</span>':''}${V[s]||''}</div><div class="ct"><h3>${esc(x.n)}</h3><p class="for">Para: ${esc(x.f)}</p><p class="easy">${esc(e.s||x.d)}</p>${e.ej?`<div class="exb"><b>EJEMPLO</b>${esc(e.ej)}</div>`:''}${x.cs?`<div class="case">${esc(x.cs)}</div>`:''}
+return `<details class="more"><summary>Entiéndelo bien y cómo vendérselo (con guion)</summary><div class="fx"><div class="tabs" role="tablist">${P.map((p,i)=>`<button type="button" role="tab" aria-selected="${!i}" data-t="${i}"><i>${i+1}</i>${p[0]}</button>`).join('')}</div>${P.map((p,i)=>`<div class="pane${i?'':' on'}" role="tabpanel"><h4>${p[1]}</h4><p class="hint">${p[2]}</p>${p[3]}</div>`).join('')}<div class="pnav"><button type="button" class="pv" disabled>← Anterior</button><button type="button" class="nx">Siguiente<span>: ${P[1][0]}</span> →</button></div></div></details>`};
+const SS=window.WIDY_S||{},SEC=window.WIDY_SEC||{},SM=window.WIDY_SM||{};
+const chips=id=>(SM[id]||[]).map(k=>`<button type="button" class="sc" data-sec="${k}">${SEC[k][0]} ${esc(SEC[k][1])}</button>`).join('');
+const card=(x,c)=>{const s=slug(x.n),e=SS[s]||{};return `<article class="card" id="${s}" style="--c:${c}"><div class="cin"><div class="vis">${EJ[s]?'<span class="ex">ejemplo</span>':''}${V[s]||''}</div><div class="ct"><h3>${esc(x.n)}</h3><div class="sx">${chips(s)}</div><p class="for">${esc(x.f)}</p><p class="easy">${esc(e.s||x.d)}</p>${e.ej?`<div class="exb"><b>EJEMPLO</b>${esc(e.ej)}</div>`:''}${x.cs?`<div class="case">${esc(x.cs)}</div>`:''}
 <div class="price"><div class="mk"><div class="k">OTRA AGENCIA COBRA</div><div class="v">${esc(x.mk)}</div></div><div><div class="k">WIDY COBRA</div><div class="v">${esc(x.p)}<small>${esc(x.m)}</small></div></div><div class="cm"><div class="k">TÚ GANAS</div><div class="v">${esc(x.c)}</div></div></div>
 ${x.u?`<div class="acts"><a class="go" href="${x.u}" target="_blank" rel="noopener">Ver la página que le mandas al cliente →</a></div>`:''}</div></div>${ficha(x,e)}</article>`};
 document.getElementById('main').innerHTML=G.map((g,i)=>`<section id="${g.id}" class="${i%2?'alt':''}"><div class="w"><div class="sh"><div class="k"><i style="background:${COL[g.id]}"></i>${String(i+1).padStart(2,'0')} · ${g.p.length} SERVICIOS</div><h2>${esc(g.t)}</h2><p>${esc(g.s)}</p></div><div class="list">${g.p.map(x=>card(x,COL[g.id])).join('')}</div></div></section>`).join('');
-document.getElementById('nav').innerHTML='<a href="#empieza">Empieza aquí</a><a href="#que">Qué ofrecer</a><a href="#base">La llamada</a>'+G.map(g=>`<a href="#${g.id}"><i style="background:${COL[g.id]}"></i>${esc(g.t)}</a>`).join('')+'<a href="#tabla">Comisiones</a><a href="#normas">Normas</a>';
+document.getElementById('nav').innerHTML='<a href="#empieza">Empieza aquí</a><a href="#sectores">Por sector</a><a href="#que">Qué ofrecer</a><a href="#base">La llamada</a>'+G.map(g=>`<a href="#${g.id}"><i style="background:${COL[g.id]}"></i>${esc(g.t)}</a>`).join('')+'<a href="#tabla">Comisiones</a><a href="#normas">Normas</a>';
 const D=[["No tiene web, solo redes","Web para negocio"],["Tienda que vende solo en local o por Instagram","Tienda online"],["Quiere web y clientes pero no puede pagar un montaje","Pack Negocio local"],["Tienda que quiere vender online en serio y no tiene tiempo","Pack Tienda que vende"],["Concesionario o compraventa que no da abasto con los mensajes","Hey Nora para concesionarios"],["Otro negocio que contesta las mismas preguntas todo el día por WhatsApp","Hey Nora para otros negocios"],["Se le escapan llamadas","Agente de voz"],["Le piden cita por WhatsApp o teléfono todo el rato","Reservas online"],["Manda presupuestos y no hace seguimiento","CRM propio"],["Tiene web pero nadie le encuentra en Google","Ficha de Google y reseñas"],["Quiere clientes ya y puede invertir en publicidad","Anuncios en Facebook e Instagram"],["Instagram parado, no tiene tiempo de publicar","Contenido para redes"],["Oficina con mucho papeleo y plazos","Agentes de IA para la oficina"],["Empresa con equipo que lo lleva todo en Excel","Software a medida"],["Restaurante con la carta en PDF","Web de restaurante o bar"]];
 document.getElementById('diag').innerHTML=D.map(([a,b])=>`<a href="#${slug(b)}"><span>${esc(a)}</span><b>${esc(b)}</b></a>`).join('');
 document.querySelector('#tb tbody').innerHTML=G.flatMap(g=>g.p.map(x=>`<tr><td><a href="#${slug(x.n)}"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${COL[g.id]};margin-right:8px"></i>${esc(x.n)}</a></td><td>${esc(x.p)} ${esc(x.m)}</td><td>${esc(x.c)}</td></tr>`)).join('');
 const norm=t=>t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const idx=new Map(G.flatMap(g=>g.p).map(x=>[slug(x.n),norm([x.n,x.f,x.d,x.cs,(SS[slug(x.n)]||{}).s,(SS[slug(x.n)]||{}).ej,...(x.sig||[]),...(x.inc||[]),...(x.q||[])].join(' '))]));
-document.getElementById('q').addEventListener('input',e=>{const v=norm(e.target.value.trim());let any=0;
-document.querySelectorAll('#main section').forEach(sec=>{let n=0;sec.querySelectorAll('.card').forEach(r=>{const ok=!v||v.split(/\s+/).every(w=>idx.get(r.id).includes(w));r.hidden=!ok;if(ok)n++});sec.hidden=!n;any+=n});
-['empieza','que','base'].forEach(i=>document.getElementById(i).hidden=!!v);
-let mm=document.getElementById('none');if(!any){if(!mm){mm=document.createElement('p');mm.id='none';mm.className='none w';document.getElementById('main').append(mm)}mm.textContent='No hay ningún servicio con «'+e.target.value+'». Prueba con otra palabra.'}else if(mm)mm.remove();
-if(v)document.getElementById('main').scrollIntoView({block:'start'})});
+let CUR=null;const qq=document.getElementById('q');
+function apply(){const v=norm(qq.value.trim());let any=0;
+document.querySelectorAll('#main section').forEach(sec=>{let n=0;sec.querySelectorAll('.card').forEach(r=>{const ok=(!v||v.split(/\s+/).every(w=>idx.get(r.id).includes(w)))&&(!CUR||(SM[r.id]||[]).includes(CUR));r.hidden=!ok;if(ok)n++});sec.hidden=!n;any+=n});
+['empieza','que','base'].forEach(i=>document.getElementById(i).hidden=!!(v||CUR));
+document.querySelectorAll('#sg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sec==CUR));
+const sb=document.getElementById('sbar');sb.hidden=!CUR;if(CUR)sb.querySelector('span').textContent=SEC[CUR][0]+' '+SEC[CUR][1]+': '+any+' servicios';
+let mm=document.getElementById('none');if(!any){if(!mm){mm=document.createElement('p');mm.id='none';mm.className='none w';document.getElementById('main').append(mm)}mm.textContent='No hay ningún servicio con «'+qq.value+'»'+(CUR?' en este sector':'')+'. Prueba con otra palabra.'}else if(mm)mm.remove();
+document.querySelectorAll('.card:not(.in)').forEach(c=>{if(!c.hidden)io.observe(c)})}
+qq.addEventListener('input',()=>{apply();if(qq.value.trim())document.getElementById('main').scrollIntoView({block:'start'})});
+function pick(k){CUR=CUR==k?null:k;apply();if(CUR)document.getElementById('main').scrollIntoView({block:'start',behavior:'smooth'})}
+document.getElementById('sg').innerHTML=Object.entries(SEC).map(([k,[e,n]])=>`<button type="button" data-sec="${k}" aria-pressed="false"><span class="e">${e}</span><span>${esc(n)}<small>${Object.values(SM).filter(v=>v.includes(k)).length} servicios para ofrecer</small></span></button>`).join('');
 function go(fx,i,bs){const ps=fx.querySelectorAll('.pane');i=Math.max(0,Math.min(ps.length-1,i));bs.forEach((b,k)=>b.setAttribute('aria-selected',k==i));ps.forEach((p,k)=>p.classList.toggle('on',k==i));bs[i].scrollIntoView({block:'nearest',inline:'center'});const pv=fx.querySelector('.pv'),nx=fx.querySelector('.nx');pv.disabled=!i;nx.disabled=i==ps.length-1;if(i<ps.length-1)nx.innerHTML='Siguiente<span>: '+bs[i+1].textContent.replace(/^\d+/,'')+'</span> →'}
 function tele(t){const L=[...t.querySelectorAll('ol li')],i=+t.dataset.i;t.querySelector('.tl-line').innerHTML=L[i]?L[i].innerHTML:'';t.querySelector('.tl-line').style.animation='none';t.querySelector('.tl-line').offsetHeight;t.querySelector('.tl-line').style.animation='';t.querySelector('.tl-n').textContent='FRASE '+(i+1)+' DE '+L.length;t.querySelector('.tl-bar i').style.width=((i+1)/L.length*100)+'%';t.querySelector('.tl-prev').disabled=!i;t.querySelector('.tl-next').textContent=i==L.length-1?'Última frase ✓':'Siguiente frase →'}
 document.querySelectorAll('.tele').forEach(tele);
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.15});
 document.querySelectorAll('.card').forEach(c=>io.observe(c));
 document.addEventListener('click',e=>{
+const sk=e.target.closest('[data-sec]');if(sk){pick(sk.dataset.sec);return}
+if(e.target.closest('#sx')){CUR=null;apply();document.getElementById('sectores').scrollIntoView({behavior:'smooth'});return}
 const b=e.target.closest('.cp');if(b){const t=[...b.closest('.tele').querySelectorAll('ol li')].map((l,i)=>(i+1)+'. '+l.textContent).join('\n');navigator.clipboard.writeText(t).then(()=>{b.textContent='Copiado ✓';setTimeout(()=>b.textContent='Copiar guion',1500)}).catch(()=>{});return}
 const tb=e.target.closest('.tabs button,.pnav button');if(tb){const fx=tb.closest('.fx'),bs=[...fx.querySelectorAll('.tabs button')];let i=+(fx.querySelector('.tabs [aria-selected=true]').dataset.t);i=tb.dataset.t!=null?+tb.dataset.t:i+(tb.classList.contains('nx')?1:-1);go(fx,i,bs);if(!tb.dataset.t)fx.querySelector('.tabs').scrollIntoView({block:'nearest',behavior:'smooth'});return}
 const tl=e.target.closest('.tl-next,.tl-prev');if(tl){const t=tl.closest('.tele');t.dataset.i=Math.max(0,Math.min(t.querySelectorAll('ol li').length-1,+t.dataset.i+(tl.classList.contains('tl-next')?1:-1)));tele(t);return}
