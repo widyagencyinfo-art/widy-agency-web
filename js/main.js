@@ -106,6 +106,7 @@
       button.textContent = 'Abriendo WhatsApp…';
       setMsg('Te llevamos a WhatsApp con tus datos listos. Solo dale a enviar 👇', 'ok');
 
+      if (window.widyClic) window.widyClic('whatsapp');
       window.open(url, '_blank', 'noopener');
 
       setTimeout(function () {

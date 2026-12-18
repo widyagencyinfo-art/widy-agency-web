@@ -120,3 +120,9 @@
 }
 @media (max-width: 980px) { .fc-embed-grid { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .fc-fields, .fc-fields-3 { grid-template-columns: 1fr; } }
+
+/* Generador de respuestas a reseñas (18-dic-2026) */
+.rs-out #rsOut { display: grid; gap: 14px; margin: 6px 0 16px; }
+.rs-resp { background: var(--sf, #fff); border: 1px solid var(--ln); border-radius: 16px; padding: 16px 16px 12px; }
+.rs-txt { white-space: pre-line; font-size: 1rem; line-height: 1.6; margin: 0 0 12px; }
+.rs-copiar { width: 100%; }

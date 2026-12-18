@@ -17,3 +17,9 @@
   .cb-chats { gap: 14px; }
   .cb-msg { font-size: .98rem; }
 }
+
+/* Caso real en páginas de chatbot por ciudad (18-dic-2026) */
+.caso-nums .caso-mod { text-align: left; }
+.caso-num, body.web .section .modules .module p.caso-num { font-family: var(--f-head, inherit) !important; font-size: clamp(2.6rem, 5vw, 3.6rem) !important; font-weight: 800 !important; line-height: 1 !important; margin: 0 0 12px !important; color: var(--ac, #1F5FF0) !important; letter-spacing: -.02em; }
+.caso-pie { margin-top: 22px; font-size: .98rem; color: var(--tx2); }
+.caso-pie a { font-weight: 600; }
