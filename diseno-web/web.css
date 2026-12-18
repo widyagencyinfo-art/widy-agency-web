@@ -598,3 +598,15 @@ body.web {
 
 /* Tira de recursos gratis bajo los pilares de concesionarios */
 .web .section .eyebrow.conce-gratis { margin-top: 48px; }
+
+/* Tablas que en el móvil pasan a fichas (diseño web por ciudad, 18-dic-2026) */
+@media (max-width: 720px) {
+  body.web .table-wrap.tabla-apilada { overflow: visible; border: 0; background: none; border-radius: 0; }
+  .tabla-apilada .price-table { min-width: 0; }
+  .tabla-apilada .price-table thead { display: none; }
+  .tabla-apilada .price-table, .tabla-apilada .price-table tbody, .tabla-apilada .price-table tr, .tabla-apilada .price-table td { display: block; width: 100%; }
+  .tabla-apilada .price-table tr { background: var(--sf); border: 1px solid var(--ln); border-radius: 18px; padding: 6px 0; margin-bottom: 14px; }
+  .tabla-apilada .price-table td { border-bottom: 0; padding: 8px 18px; }
+  .tabla-apilada .price-table td:first-child { font-weight: 700; font-size: 1.08rem; padding-top: 14px; }
+  .tabla-apilada .price-table td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--tx2); margin-bottom: 2px; }
+}
