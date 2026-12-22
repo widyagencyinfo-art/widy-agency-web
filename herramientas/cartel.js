@@ -8,7 +8,7 @@
   var link = $('ct-link'), nombre = $('ct-nombre'), frase = $('ct-frase');
   if (!link) { return; }
   var poster = $('ctPoster'), canvas = $('ct-qr'), help = $('ct-help'), AYUDA = help.innerHTML;
-  var btnPrint = $('ct-print'), btnPng = $('ct-png');
+  var btnPrint = $('ct-print'), btnPng = $('ct-png'), btnSvg = $('ct-svg');
   var VALIDOS = /^https:\/\/([a-z0-9-]+\.)*(g\.page|goo\.gl|google\.[a-z.]+)\//i;
 
   function radio(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ''; }
@@ -35,20 +35,41 @@
     poster.setAttribute('data-tema', radio('ct-tema') || 'claro');
     poster.setAttribute('data-tam', radio('ct-tam') || 'A5');
     dibujar(canvas, ok ? url : '');
-    btnPrint.disabled = btnPng.disabled = !ok;
+    btnPrint.disabled = btnPng.disabled = btnSvg.disabled = !ok;
   }
 
   ['input', 'change'].forEach(function (ev) { $('cartelForm').addEventListener(ev, actualizar); });
   $('cartelForm').addEventListener('submit', function (e) { e.preventDefault(); });
 
+  document.querySelectorAll('.ct-frases .chip').forEach(function (b) {
+    b.addEventListener('click', function () { frase.value = b.textContent; actualizar(); });
+  });
+
+  function copia() {
+    var big = document.createElement('canvas'); big.width = big.height = 1024;
+    dibujar(big, link.value.trim());
+    var p = poster.cloneNode(true), img = document.createElement('img');
+    p.removeAttribute('id'); p.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); });
+    img.src = big.toDataURL('image/png'); img.alt = ''; p.querySelector('canvas').replaceWith(img);
+    return p;
+  }
   btnPrint.addEventListener('click', function () {
-    var st = $('ct-page') || document.createElement('style');
-    st.id = 'ct-page';
-    st.textContent = '@page { size: ' + (radio('ct-tam') || 'A5') + ' portrait; margin: 0; }';
-    document.head.appendChild(st);
-    document.body.classList.add('imprimiendo-cartel');
-    window.print();
-    setTimeout(function () { document.body.classList.remove('imprimiendo-cartel'); }, 500);
+    var tam = radio('ct-tam') || 'A5', caja = document.createElement('div');
+    caja.className = 'ct-hoja ct-hoja-' + tam;
+    for (var i = 0; i < (tam === 'T8' ? 8 : 1); i++) { caja.appendChild(copia()); }
+    var imgs = Array.prototype.map.call(caja.querySelectorAll('img'), function (im) { return im.decode().catch(function () {}); });
+    Promise.all(imgs).then(function () {
+      window.widyImprimir(caja, '@page { size: ' + { A6: '105mm 148mm', A5: '148mm 210mm', A4: '210mm 297mm', T8: '210mm 297mm' }[tam] + '; margin: 0; }');
+    });
+  });
+  btnSvg.addEventListener('click', function () {
+    var qr = window.qrcode(0, 'M'); qr.addData(link.value.trim()); qr.make();
+    var n = qr.getModuleCount(), t = n + 8, d = '';
+    for (var r = 0; r < n; r++) { for (var c = 0; c < n; c++) { if (qr.isDark(r, c)) { d += 'M' + (c + 4) + ' ' + (r + 4) + 'h1v1h-1z'; } } }
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + t + ' ' + t + '" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h' + t + 'v' + t + 'H0z"/><path fill="#0e0e10" d="' + d + '"/></svg>';
+    var u = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' })), a = document.createElement('a');
+    a.download = 'qr-resenas-google.svg'; a.href = u; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(u); }, 2000);
   });
   btnPng.addEventListener('click', function () {
     var big = document.createElement('canvas'); big.width = big.height = 1024;
