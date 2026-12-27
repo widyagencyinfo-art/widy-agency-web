@@ -181,3 +181,9 @@ body.menu-abierto { overflow: hidden; }
 .ftr .btn svg, .drawer .btn svg, .cta-bar .btn svg { width: 22px; height: 22px; flex-shrink: 0; }
 .topbar-wa svg { width: 18px; height: 18px; }
 .ftr .btn, .drawer .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+
+/* ---------- Acceso de clientes (27-dic) ---------- */
+.hdr .hdr-portal { gap: 9px; padding: 10px 16px; white-space: nowrap; font-weight: 600; }
+.hdr .hdr-portal svg, .dr-main .dr-portal svg { flex: none; width: 19px; height: 19px; }
+.dr-main .dr-portal { gap: 12px; color: var(--ac, #1F5FF0); }
+@media (max-width: 980px) { .hdr .hdr-portal { display: none; } }

@@ -40,6 +40,23 @@
     window.addEventListener('scroll', alBajar, { passive: true });
   })();
 
+  /* Acceso para los que ya son clientes: cabecera, menú del móvil y pie (27-dic) */
+  (function () {
+    var URL_PORTAL = 'https://portal.widy.agency';
+    function enlace(clase, texto) {
+      var a = document.createElement('a');
+      a.href = URL_PORTAL; a.rel = 'nofollow noopener'; a.className = clase;
+      a.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>';
+      a.appendChild(document.createTextNode(texto));
+      return a;
+    }
+    var acc = document.querySelector('.hdr-actions'), menu = document.querySelector('.drawer .dr-main');
+    var pie = document.querySelector('.ftr-col[aria-label="Widy"]');
+    if (acc) acc.insertBefore(enlace('hdr-link hdr-portal', 'Soy cliente'), acc.firstChild);
+    if (menu) menu.insertBefore(enlace('dr-portal', 'Ya soy cliente, entrar'), menu.firstChild);
+    if (pie) { var f = enlace('', 'Entrar como cliente'); f.removeChild(f.firstChild); pie.appendChild(f); }
+  })();
+
   /* Menú móvil */
   var toggle = document.getElementById('navToggle');
   var nav = document.getElementById('nav');
