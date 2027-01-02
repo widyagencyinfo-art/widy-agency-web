@@ -3,11 +3,16 @@
   'use strict';
   var q = new URLSearchParams(location.search);
   // moda y pelu: enlace que manda el respondedor de WhatsApp (19-nov-2026)
-  var S = ['gestoria', 'moda', 'pelu', 'belleza', 'restaurante'].indexOf(q.get('s')) >= 0 ? q.get('s') : 'conce';
+  var S = ['gestoria', 'moda', 'pelu', 'belleza', 'restaurante', 'web'].indexOf(q.get('s')) >= 0 ? q.get('s') : 'conce';
   var N = (q.get('n') || '').slice(0, 120);
   var C = (q.get('c') || '').slice(0, 400);
   var $ = function (id) { return document.getElementById(id); };
   var WA = 'https://wa.me/34624869847';
+  // Primero la puerta de Netlify: con fútbol, en España no carga Cloudflare (bloqueo de LaLiga). Si falla, directo al worker.
+  var APIS = ['https://widy-puerta.netlify.app', 'https://widy-api.widyagency-info.workers.dev'], API = APIS[0];
+  // Página de la web desde la que llega («Prefiero que me llaméis»)
+  var PAGINA = '';
+  try { if (document.referrer && new URL(document.referrer).hostname === location.hostname) PAGINA = new URL(document.referrer).pathname.slice(0, 120); } catch (e) {}
 
   var T = {
     conce: {
@@ -49,6 +54,13 @@
       sub: 'Mira el vídeo (1 minuto y medio) y elige hora. <strong>20 minutos</strong> para enseñarte cómo quedaría lo vuestro, sin compromiso.',
       win: 'Darío · Widy · restaurantes',
     },
+    // Visitas de la web que prefieren que las llamen (2-ene-2027). Sin vídeo.
+    web: {
+      t1: 'Te llamamos', t2: 'cuando <em>te venga bien</em>.', para: 'Llamada gratis de 10 minutos',
+      paso1: 'Qué negocio tienes y qué te hace falta.',
+      regalo: false, trabajos: false,
+      sub: 'Elige día y hora. <strong>Te llama Darío, el fundador de Widy</strong>, y te dice claro qué haría en tu negocio y cuánto cuesta.',
+    },
   }[S];
   // ?o=resumen → misma reserva que gestoría (s=gestoria), pero con la oferta del «resumen de las 8» (22-oct-2026)
   if (q.get('o') === 'resumen') {
@@ -68,7 +80,7 @@
   if (T.sub) $('sub').innerHTML = T.sub;
   if (T.win) $('win-t').textContent = T.win;
   if (!T.trabajos) $('trabajos').hidden = true;
-  if (S !== 'conce' && S !== 'gestoria') {   // las llamadas del respondedor son de 20 minutos
+  if (S !== 'conce' && S !== 'gestoria' && S !== 'web') {   // las llamadas del respondedor son de 20 minutos
     [].forEach.call(document.querySelectorAll('li'), function (el) {   // <li><svg …/>10 minutos por teléfono</li>
       [].forEach.call(el.childNodes, function (n) {
         if (n.nodeType === 3 && /10 minutos por teléfono/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace('10 minutos', '20 minutos');
@@ -128,7 +140,8 @@
 
   function api(datos) {
     datos.s = S; datos.n = N; datos.c = C;
-    return fetch('https://widy-api.widyagency-info.workers.dev/api/agenda', {
+    if (S === 'web') datos.pagina = PAGINA;
+    return fetch(API + '/api/agenda', {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos),
     }).then(function (r) { return r.json().catch(function () { return { ok: false }; }); });
   }
@@ -240,9 +253,20 @@
     $('paso-dia').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
-  function cargarHuecos() {
-    fetch('https://widy-api.widyagency-info.workers.dev/api/agenda', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (r) {
+  function pedirHuecos() {
+    var op = { cache: 'no-store' };
+    if (window.AbortSignal && AbortSignal.timeout) op.signal = AbortSignal.timeout(7000);
+    return fetch(API + '/api/agenda', op).then(function (r) { return r.json(); }).then(function (r) {
       if (!r || !r.ok) throw new Error('api');
+      return r;
+    });
+  }
+
+  function cargarHuecos() {
+    pedirHuecos().catch(function (e) {
+      if (API !== APIS[0]) throw e;
+      API = APIS[1]; return pedirHuecos();
+    }).then(function (r) {
       libres = {}; orden = [];
       hoy = r.hoy || ISO(new Date());
       MANANA = r.manana || []; TARDE = r.tarde || [];

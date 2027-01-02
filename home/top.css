@@ -445,7 +445,7 @@ a.tp-br{display:block;text-decoration:none;cursor:pointer}
   .tp .tp-h1 .tp-kw{margin-bottom:12px;font-size:.72rem}
   .tp-sub{font-size:1.04rem;margin-top:16px}
   .tp-cta{margin-top:22px;gap:10px;flex-wrap:nowrap}
-  .tp-cta .tp-btn{min-height:54px;padding:0 18px;font-size:1rem}
+  .tp-cta .tp-btn{min-height:54px;padding:0 15px;font-size:1rem}
   .tp-cta .tp-btn-main{flex:1 1 auto}
   .tp-cta .tp-btn-ghost{flex:0 0 auto}
   .tp-checks{display:none}

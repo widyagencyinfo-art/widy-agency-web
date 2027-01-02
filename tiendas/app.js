@@ -9,10 +9,23 @@ const state = {
 };
 
 // Los huecos salen de la agenda de Widy (la misma que /agenda): lead + reunión + aviso al móvil
-async function cargarAgenda() {
-  const res = await fetch('https://widy-api.widyagency-info.workers.dev/api/agenda', { cache: 'no-store' });
+// Primero la puerta de Netlify: con fútbol, en España no carga Cloudflare (bloqueo de LaLiga). Si falla, directo al worker.
+const APIS = ['https://widy-puerta.netlify.app', 'https://widy-api.widyagency-info.workers.dev'];
+let API = APIS[0];
+async function pedirAgenda() {
+  const op = { cache: 'no-store' };
+  if (window.AbortSignal && AbortSignal.timeout) op.signal = AbortSignal.timeout(7000);
+  const res = await fetch(`${API}/api/agenda`, op);
   const data = await res.json();
   if (!res.ok || !data.ok) throw new Error('agenda');
+  return data;
+}
+async function cargarAgenda() {
+  let data;
+  try { data = await pedirAgenda(); } catch (e) {
+    if (API !== APIS[0]) throw e;
+    API = APIS[1]; data = await pedirAgenda();
+  }
   state.dias = {};
   data.dias.forEach((d) => { state.dias[d.fecha] = d.horas; });
 }
@@ -301,7 +314,7 @@ form.addEventListener('submit', async (e) => {
   submitBtn.querySelector('.btn-spinner').hidden = false;
 
   try {
-    const res = await fetch('https://widy-api.widyagency-info.workers.dev/api/agenda', {
+    const res = await fetch(`${API}/api/agenda`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),

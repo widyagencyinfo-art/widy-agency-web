@@ -117,7 +117,7 @@
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Escribe un correo válido.'; correo.focus(); return; }
       if (!form.elements.acepto.checked) { err.textContent = 'Marca la casilla de la política de privacidad.'; return; }
       boton.disabled = true;
-      fetch('https://widy-api.widyagency-info.workers.dev/api/newsletter', {
+      fetch('https://widy-puerta.netlify.app/api/newsletter', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: email, acepto: true, pagina: location.pathname, web: form.elements.web.value })
       }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok && d.ok, d: d }; }); })
@@ -140,7 +140,17 @@
 
   // Borrador 26-nov: ya no salta a los 2 s. Sale cuando han leído más de media página o a los 45 s.
   var abierto = false;
-  function abreUnaVez() { if (abierto) return; abierto = true; quitaDisparadores(); abre(); }
+  // Nunca encima de las opciones de contacto: ahí el cliente está a punto de escribir (2-ene-2027)
+  function enContacto() {
+    return Array.prototype.some.call(document.querySelectorAll('.wa-card, .tp-opts'), function (el) {
+      var c = el.getBoundingClientRect(); return c.height > 0 && c.top < innerHeight && c.bottom > 0;
+    });
+  }
+  function abreUnaVez() {
+    if (abierto) return;
+    if (enContacto()) { clearTimeout(reloj); reloj = setTimeout(abreUnaVez, 20000); return; }
+    abierto = true; quitaDisparadores(); abre();
+  }
   function alBajar() {
     var max = document.documentElement.scrollHeight - innerHeight;
     if (max > 0 && scrollY / max > 0.55) abreUnaVez();

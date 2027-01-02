@@ -1272,7 +1272,14 @@ body.web:not(.portada) .cta-section .section-lead,body.web:not(.portada) .cta-se
 body.web:not(.portada) .cta-section .ticks svg{stroke:var(--tps)}
 body.web:not(.portada) .cta-section .me,body.web:not(.portada) .cta-section .me *{color:#C2CFEE}
 body.web:not(.portada) .cta-section .me strong{color:#fff}
-body.web:not(.portada) .cta-section .wa-card,body.web:not(.portada) .cta-section .wa-card *{color:revert}
+/* 2-ene-2027: antes ponía color:revert y dejaba los enlaces en azul del navegador y «¿Prefieres hablar?» blanco sobre blanco */
+body.web:not(.portada) .cta-section .wa-card,body.web:not(.portada) .cta-section .wa-card *{color:var(--tx)}
+body.web:not(.portada) .cta-section .wa-card .wa-card-s,body.web:not(.portada) .cta-section .wa-card .wa-opt-txt span,body.web:not(.portada) .cta-section .wa-card .wa-call{color:var(--mu)}
+body.web:not(.portada) .cta-section .wa-card .wa-call a{color:var(--ac)}
+body.web:not(.portada) .cta-section .wa-card .wa-opt-go,body.web:not(.portada) .cta-section .wa-card .wa-opt-go *{color:#fff}
+body.web:not(.portada) .cta-section .wa-card .wa-opt-hl strong{color:#04240f}
+body.web:not(.portada) .cta-section .wa-card .wa-opt-hl .wa-opt-txt span{color:rgba(4,36,15,.8)}
+body.web:not(.portada) .cta-section .wa-card .wa-opt-hl .wa-opt-go,body.web:not(.portada) .cta-section .wa-card .wa-opt-hl .wa-opt-go *{color:#25D366}
 body.web:not(.portada) .cta-section + .ftr,body.web:not(.portada) .cta-section + footer{margin-top:0}
 
 @media(min-width:900px){

@@ -2,7 +2,7 @@
    Cuenta cuántas veces se pulsa WhatsApp o llamar, por página y por origen de la visita
    (Google, otro buscador, directo u otra web). No guarda nada personal: ni IP ni datos. */
 (function () {
-  var API = 'https://widy-api.widyagency-info.workers.dev/api/clic';
+  var API = 'https://widy-puerta.netlify.app/api/clic';   // puerta de Netlify: Cloudflare no carga en España con fútbol
   function origen() {
     var r = document.referrer || '';
     if (!r) return 'directo';
@@ -34,5 +34,6 @@
     var h = a.getAttribute('href') || '';
     if (/wa\.me\/|api\.whatsapp\.com|web\.whatsapp\.com/.test(h)) enviar('whatsapp');
     else if (/^tel:/i.test(h)) enviar('llamar');
+    else if (/^\/agenda\?s=web/.test(h)) enviar('agenda');
   }, true);
 })();
